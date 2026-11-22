@@ -2763,136 +2763,139 @@ html[data-theme="dark"] .exam-manager-item .priority-exam-tag {
 </style>
 
 
-<style id="edufocus-responsive-navigation-v3">
-/* One consistent navigation system. All original tab IDs and click behavior remain unchanged. */
-.tabs {
-  display:flex !important;
-  align-items:stretch !important;
-  gap:5px !important;
-  background:#ffffff !important;
-  border:1px solid #e5e7eb !important;
-  border-radius:16px !important;
-  padding:6px !important;
-  box-shadow:0 8px 24px rgba(30,41,59,.10) !important;
-  scrollbar-width:none !important;
-}
-.tabs::-webkit-scrollbar { display:none !important; }
-.tabs .tab,
-.tabs #efAddonLauncher {
-  box-sizing:border-box !important;
-  min-width:0 !important;
-  min-height:52px !important;
-  flex:1 1 0 !important;
-  display:flex !important;
-  flex-direction:column !important;
-  align-items:center !important;
-  justify-content:center !important;
-  gap:4px !important;
-  padding:7px 4px !important;
-  margin:0 !important;
-  border:1px solid transparent !important;
-  border-radius:11px !important;
-  background:transparent !important;
-  color:#667085 !important;
-  box-shadow:none !important;
-  font:700 11px/1.1 system-ui,-apple-system,"Segoe UI",sans-serif !important;
-  letter-spacing:0 !important;
-  text-align:center !important;
-  text-decoration:none !important;
-  white-space:nowrap !important;
-  cursor:pointer !important;
-  position:static !important;
-  inset:auto !important;
-  transform:none !important;
-}
-.tabs .tab .ti,
-.tabs #efAddonLauncher .ef-more-icon {
-  display:grid !important;
-  place-items:center !important;
-  width:19px !important;
-  height:19px !important;
-  font-size:17px !important;
-  line-height:1 !important;
-  color:inherit !important;
-}
-.tabs .tab .ti svg,
-.tabs #efAddonLauncher .ef-more-icon svg {
-  width:19px !important;
-  height:19px !important;
-  fill:none !important;
-  stroke:currentColor !important;
-  stroke-width:1.8 !important;
-  stroke-linecap:round !important;
-  stroke-linejoin:round !important;
-}
-.tabs .tab.active {
-  background:#f0eaff !important;
-  color:#6941c6 !important;
-  border-color:#e2d7ff !important;
-  box-shadow:inset 0 0 0 1px rgba(105,65,198,.04) !important;
-}
-.tabs .tab:hover,
-.tabs #efAddonLauncher:hover {
-  background:#f7f5ff !important;
-  color:#6941c6 !important;
-}
-.tabs #efAddonLauncher { z-index:auto !important; }
-@media (max-width:760px) {
-  body { padding-bottom:0 !important; }
-  .wrap { padding-bottom:calc(112px + env(safe-area-inset-bottom)) !important; }
+<style id="edufocus-mobile-tablet-navigation-only">
+/* Mobile and tablet only. Desktop navigation rules are deliberately untouched. */
+@media (max-width:900px) {
   body .tabs {
     position:fixed !important;
-    left:50% !important;
-    right:auto !important;
+    left:0 !important;
+    right:0 !important;
     top:auto !important;
-    bottom:calc(8px + env(safe-area-inset-bottom)) !important;
-    transform:translateX(-50%) !important;
-    width:calc(100% - 16px) !important;
-    max-width:720px !important;
+    bottom:0 !important;
+    width:100% !important;
+    max-width:none !important;
+    min-height:70px !important;
+    height:auto !important;
     margin:0 !important;
-    z-index:10010 !important;
+    padding:7px 6px calc(7px + env(safe-area-inset-bottom, 0px)) !important;
+    display:flex !important;
+    flex-direction:row !important;
+    flex-wrap:nowrap !important;
+    align-items:stretch !important;
+    justify-content:space-between !important;
     gap:3px !important;
-    padding:5px !important;
-    border-radius:16px !important;
-    overflow-x:auto !important;
-    overflow-y:hidden !important;
-    overscroll-behavior-x:contain !important;
-    -webkit-overflow-scrolling:touch !important;
+    overflow:visible !important;
+    box-sizing:border-box !important;
+    border-radius:15px 15px 0 0 !important;
+    background:#fff !important;
+    border:1px solid #dce3ef !important;
+    box-shadow:0 -5px 22px rgba(25,40,70,.10) !important;
+    z-index:10020 !important;
   }
+  body .tabs::before { display:none !important; content:none !important; }
+
   body .tabs .tab,
   body .tabs #efAddonLauncher {
+    position:static !important;
+    inset:auto !important;
+    transform:none !important;
+    float:none !important;
+    display:flex !important;
+    flex:1 1 0 !important;
+    min-width:0 !important;
+    max-width:none !important;
     min-height:54px !important;
-    flex:1 0 0 !important;
-    padding:6px 3px !important;
-    font-size:clamp(9px,2.45vw,11px) !important;
+    height:auto !important;
+    margin:0 !important;
+    padding:5px 1px !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    justify-content:center !important;
+    gap:4px !important;
+    border:1px solid transparent !important;
+    border-radius:11px !important;
+    background:transparent !important;
+    color:#66748a !important;
+    box-shadow:none !important;
+    font-family:inherit !important;
+    font-size:10px !important;
+    font-weight:600 !important;
+    line-height:1.1 !important;
+    text-align:center !important;
+    white-space:normal !important;
+    overflow:visible !important;
+    cursor:pointer !important;
   }
-  /* Keep Buzzy clear of the bottom navigation, with no separate More button floating over content. */
+  body .tabs .tab .ti,
+  body .tabs #efAddonLauncher .ti {
+    display:flex !important;
+    flex:0 0 18px !important;
+    width:18px !important;
+    height:18px !important;
+    align-items:center !important;
+    justify-content:center !important;
+    visibility:visible !important;
+    opacity:1 !important;
+    font-size:0 !important;
+    line-height:0 !important;
+  }
+  body .tabs .tab .ti svg,
+  body .tabs #efAddonLauncher .ti svg {
+    display:block !important;
+    width:18px !important;
+    height:18px !important;
+    fill:none !important;
+    stroke:currentColor !important;
+    stroke-width:1.8 !important;
+    stroke-linecap:round !important;
+    stroke-linejoin:round !important;
+  }
+  body .tabs .tab > span:not(.ti),
+  body .tabs #efAddonLauncher .ef-more-label {
+    display:block !important;
+    min-width:0 !important;
+    max-width:100% !important;
+    font-size:clamp(8px, 2.25vw, 10px) !important;
+    line-height:1.1 !important;
+    text-align:center !important;
+    white-space:normal !important;
+    overflow-wrap:anywhere !important;
+  }
+  body .tabs .tab.active {
+    color:#5b45d6 !important;
+    background:#f0edff !important;
+    border-color:#d9d1ff !important;
+    box-shadow:inset 0 0 0 1px rgba(91,69,214,.04) !important;
+  }
+  body .tabs .tab:focus-visible,
+  body .tabs #efAddonLauncher:focus-visible {
+    outline:2px solid #8b7cf6 !important;
+    outline-offset:1px !important;
+  }
+  body .tabs #efAddonLauncher {
+    z-index:1 !important;
+  }
+
+  /* Keep the last page content clear of the fixed navigation. */
+  body { padding-bottom:calc(92px + env(safe-area-inset-bottom, 0px)) !important; }
+  body .wrap { padding-bottom:calc(100px + env(safe-area-inset-bottom, 0px)) !important; }
+
+  /* Keep Buzzy above the navigation rather than over the page or tabs. */
   body #buzzyRoot {
-    position:fixed !important;
-    right:12px !important;
-    left:auto !important;
-    top:auto !important;
-    bottom:calc(82px + env(safe-area-inset-bottom)) !important;
-    inset:auto 12px calc(82px + env(safe-area-inset-bottom)) auto !important;
-    z-index:10005 !important;
+    bottom:calc(82px + env(safe-area-inset-bottom, 0px)) !important;
+    inset:auto 12px calc(82px + env(safe-area-inset-bottom, 0px)) auto !important;
   }
 }
 @media (max-width:390px) {
+  body .tabs { gap:1px !important; padding-left:3px !important; padding-right:3px !important; }
   body .tabs .tab,
-  body .tabs #efAddonLauncher {
-    flex:0 0 51px !important;
-    min-width:51px !important;
-    font-size:9px !important;
-    padding-inline:2px !important;
-  }
-  body .tabs { justify-content:flex-start !important; }
-}
-@media (min-width:761px) {
-  .tabs { position:sticky !important; top:8px !important; z-index:10010 !important; }
-  .tabs .tab, .tabs #efAddonLauncher { min-height:56px !important; }
-}
-@media (prefers-reduced-motion:reduce) {
-  .tabs, .tabs * { scroll-behavior:auto !important; transition:none !important; }
+  body .tabs #efAddonLauncher { padding-left:0 !important; padding-right:0 !important; }
+  body .tabs .tab .ti,
+  body .tabs #efAddonLauncher .ti,
+  body .tabs .tab .ti svg,
+  body .tabs #efAddonLauncher .ti svg { width:16px !important; height:16px !important; }
+  body .tabs .tab > span:not(.ti),
+  body .tabs #efAddonLauncher .ef-more-label { font-size:8px !important; }
 }
 </style>
 
@@ -2916,7 +2919,7 @@ setTimeout(window.efLoaderDone,5000);})();
 <h2 data-i18n="Focus. Study. Achieve.">Focus. Study. Achieve.</h2>
 <p data-i18n="Small steps today can lead to big progress tomorrow. Focus on today.">Small steps today can lead to big progress tomorrow. Focus on today.</p>
 </section>
-<nav aria-label="Main navigation" class="tabs" role="tablist"><button aria-controls="home" aria-selected="true" class="tab active" data-tab="home" id="tab-home" role="tab" tabindex="0" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span><span data-i18n="Home">Home</span></button><button aria-controls="timerTab" aria-selected="false" class="tab" data-tab="timerTab" id="tab-timerTab" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><span data-i18n="Focus">Focus</span></button><button aria-controls="planner" aria-selected="false" class="tab" data-tab="planner" id="tab-planner" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h3M8 17h6"/></svg></span><span data-i18n="Planner">Planner</span></button><button aria-controls="studyHub" aria-selected="false" class="tab" data-tab="studyHub" id="tab-studyHub" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 5.5v13A2.5 2.5 0 0 1 6.5 16H20M8 7h8"/></svg></span><span data-i18n="Study Hub">Study Hub</span></button><button aria-controls="practice" aria-selected="false" class="tab" data-tab="practice" id="tab-practice" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></span><span data-i18n="Practice">Practice</span></button><button aria-controls="progress" aria-selected="false" class="tab" data-tab="progress" id="tab-progress" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h17"/><path d="m7 15 4-4 3 2 5-7"/></svg></span><span data-i18n="Progress">Progress</span></button><button id="efAddonLauncher" class="ef-more-nav" type="button" aria-label="More Study Tools" aria-haspopup="dialog" aria-controls="efAddonOverlay" aria-expanded="false" title="More Study Tools"><span class="ef-more-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="ef-more-label">More</span></button></nav>
+<nav aria-label="Main navigation" class="tabs" role="tablist"><button aria-controls="home" aria-selected="true" class="tab active" data-tab="home" id="tab-home" role="tab" tabindex="0" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9M9 21v-7h6v7"/></svg></span><span data-i18n="Home">Home</span></button><button aria-controls="timerTab" aria-selected="false" class="tab" data-tab="timerTab" id="tab-timerTab" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><span data-i18n="Focus">Focus</span></button><button aria-controls="planner" aria-selected="false" class="tab" data-tab="planner" id="tab-planner" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><span data-i18n="Planner">Planner</span></button><button aria-controls="studyHub" aria-selected="false" class="tab" data-tab="studyHub" id="tab-studyHub" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20M8 6h8M8 10h8"/></svg></span><span data-i18n="Study Hub">Study Hub</span></button><button aria-controls="practice" aria-selected="false" class="tab" data-tab="practice" id="tab-practice" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg></span><span data-i18n="Practice">Practice</span></button><button aria-controls="progress" aria-selected="false" class="tab" data-tab="progress" id="tab-progress" role="tab" tabindex="-1" type="button"><span aria-hidden="true" class="ti"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/></svg></span><span data-i18n="Progress">Progress</span></button><button id="efAddonLauncher" type="button" aria-haspopup="dialog" aria-controls="efAddonOverlay" class="ef-mobile-more"><span class="ti ef-more-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="ef-more-label">More</span></button></nav>
 <main>
 <section aria-labelledby="tab-home" class="tab-panel active" id="home" role="tabpanel">
   <div class="home-hero">
