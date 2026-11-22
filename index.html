@@ -2572,14 +2572,151 @@ html[data-theme="dark"] .bz-action.primary{color:#10203a}
 </style>
 
 
-<style id="edufocus-mobile-buzzy-position-fix">
+<style id="edufocus-mobile-layout-final-fix">
+/* Mobile-only layout corrections: keep floating controls clear of page content and navigation. */
 @media (max-width: 620px) {
-  /* Keep Buzzy above the More Study Tools launcher on phone screens. */
-  #buzzyRoot {
+  /* Reserve enough scrollable space for the fixed two-row bottom navigation. */
+  body {
+    padding-bottom: calc(220px + env(safe-area-inset-bottom)) !important;
+  }
+
+  /* Keep the existing navigation layout, but make its full two-row height predictable. */
+  body .tabs {
+    min-height: 0 !important;
+    padding: 7px 7px calc(7px + env(safe-area-inset-bottom)) !important;
+    row-gap: 5px !important;
+    box-sizing: border-box !important;
+  }
+  body .tabs .tab {
+    min-height: 52px !important;
+    font-size: 12px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+    overflow-wrap: normal !important;
+  }
+  body .tabs .tab .ti { display: none !important; }
+
+  /* More Study Tools sits just above the navigation, not over cards or text. */
+  body #efAddonLauncher {
     right: 12px !important;
-    bottom: calc(180px + env(safe-area-inset-bottom)) !important;
+    bottom: calc(190px + env(safe-area-inset-bottom)) !important;
+    left: auto !important;
+    top: auto !important;
     z-index: 1002 !important;
   }
+
+  /* Buzzy is stacked above More Study Tools with a clear gap. */
+  body #buzzyRoot {
+    position: fixed !important;
+    right: 12px !important;
+    bottom: calc(278px + env(safe-area-inset-bottom)) !important;
+    left: auto !important;
+    top: auto !important;
+    inset: auto 12px calc(278px + env(safe-area-inset-bottom)) auto !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 1003 !important;
+  }
+  body #buzzyLauncher {
+    width: 58px !important;
+    height: 58px !important;
+  }
+  body #buzzyLauncher svg {
+    width: 54px !important;
+    height: 54px !important;
+  }
+
+  /* Improve contrast inside the dark priority-exam card without changing its buttons. */
+  .exam-manager-item.priority-exam {
+    color: #f4f7ff !important;
+  }
+  .exam-manager-item.priority-exam strong {
+    color: #f8fbff !important;
+  }
+  .exam-manager-item.priority-exam small {
+    color: #cbd5e1 !important;
+  }
+  .exam-manager-item.priority-exam .priority-exam-tag {
+    color: #173b75 !important;
+    background: #e0edff !important;
+  }
+}
+
+@media (max-width: 380px) {
+  body #efAddonLauncher { right: 9px !important; }
+  body #buzzyRoot {
+    right: 9px !important;
+    inset: auto 9px calc(270px + env(safe-area-inset-bottom)) auto !important;
+    bottom: calc(270px + env(safe-area-inset-bottom)) !important;
+  }
+}
+</style>
+
+
+<style id="edufocus-exam-card-theme-fix">
+/* Exam cards follow the active site theme on every device. */
+html[data-theme="light"] .exam-manager-item {
+  background: linear-gradient(135deg, #ffffff 0%, #f1f6ff 100%) !important;
+  color: #172b4d !important;
+  border: 1px solid #d5e1f0 !important;
+  box-shadow: 0 5px 16px rgba(28, 57, 98, .07) !important;
+}
+html[data-theme="light"] .exam-manager-item strong {
+  color: #172b4d !important;
+}
+html[data-theme="light"] .exam-manager-item small {
+  color: #61738e !important;
+}
+html[data-theme="light"] .exam-manager-item .exam-past {
+  color: #b42332 !important;
+}
+html[data-theme="light"] .exam-manager-item.priority-exam {
+  background: linear-gradient(135deg, #edf5ff 0%, #dcecff 100%) !important;
+  color: #172b4d !important;
+  border: 1px solid #9fc5f2 !important;
+  box-shadow: 0 5px 18px rgba(37, 99, 235, .10) !important;
+}
+html[data-theme="light"] .exam-manager-item.priority-exam strong,
+html[data-theme="light"] .exam-manager-item.priority-exam small {
+  color: #294365 !important;
+}
+html[data-theme="light"] .exam-manager-item .priority-exam-tag {
+  background: #d5e8ff !important;
+  color: #1d4f91 !important;
+  border: 1px solid #b8d7ff !important;
+}
+
+/* Dark theme retains a deliberate dark surface with readable text. */
+html[data-theme="dark"] .exam-manager-item {
+  background: linear-gradient(135deg, #17263b 0%, #101c2e 100%) !important;
+  color: #f1f5fb !important;
+  border: 1px solid #344760 !important;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, .18) !important;
+}
+html[data-theme="dark"] .exam-manager-item strong {
+  color: #f7faff !important;
+}
+html[data-theme="dark"] .exam-manager-item small {
+  color: #c0ccdc !important;
+}
+html[data-theme="dark"] .exam-manager-item .exam-past {
+  color: #ffb6c1 !important;
+}
+html[data-theme="dark"] .exam-manager-item.priority-exam {
+  background: linear-gradient(120deg, #1b3858 0%, #14243a 100%) !important;
+  border-color: #5795d2 !important;
+  color: #f7faff !important;
+}
+html[data-theme="dark"] .exam-manager-item.priority-exam strong,
+html[data-theme="dark"] .exam-manager-item.priority-exam small {
+  color: #e3edf9 !important;
+}
+html[data-theme="dark"] .exam-manager-item .priority-exam-tag {
+  background: #244f79 !important;
+  color: #e0efff !important;
+  border: 1px solid #376b9d !important;
 }
 </style>
 
