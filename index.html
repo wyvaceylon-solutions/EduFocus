@@ -2571,6 +2571,18 @@ html[data-theme="dark"] .bz-action.primary{color:#10203a}
 }
 </style>
 
+
+<style id="edufocus-mobile-buzzy-position-fix">
+@media (max-width: 620px) {
+  /* Keep Buzzy above the More Study Tools launcher on phone screens. */
+  #buzzyRoot {
+    right: 12px !important;
+    bottom: calc(180px + env(safe-area-inset-bottom)) !important;
+    z-index: 1002 !important;
+  }
+}
+</style>
+
 </head>
 <body>
 <div id="efLoader" role="status" aria-live="polite" aria-label="Loading EduFocus"><div class="ef-l-box"><div class="ef-l-mark" aria-hidden="true">EF</div><div class="ef-l-word">Edu<b>Focus</b></div><div class="ef-l-tag">FOCUS · PLAN · ACHIEVE</div><div class="ef-l-bar" aria-hidden="true"><i></i></div></div></div>
@@ -3829,8 +3841,9 @@ tabs.forEach(function(b,i){
   if(k==='ArrowDown'||k==='ArrowRight')j=(i+1)%tabs.length;else if(k==='ArrowUp'||k==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;else if(k==='Home')j=0;else if(k==='End')j=tabs.length-1;
   if(j>=0){e.preventDefault();tabs[j].focus();tabs[j].click();}});});
 document.addEventListener('click',function(e){var g=e.target.closest&&e.target.closest('[data-goto]');if(g){var t=document.querySelector('.tab[data-tab="'+g.dataset.goto+'"]');if(t)t.click();}});
-var start=REV[(location.hash||'').slice(1)];try{start=start||localStorage.getItem('ef_tab');}catch(e){}
-var st=start&&document.querySelector('.tab[data-tab="'+start+'"]');if(st&&start!=='home')st.click();else sync();
+// Always open EduFocus on Home when the page starts, instead of restoring the last visited tab.
+var homeTab=document.querySelector('.tab[data-tab="home"]');
+if(homeTab)homeTab.click();else sync();
 /* Settings */
 var dlg=$('settingsDialog');
 function openS(){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');}
