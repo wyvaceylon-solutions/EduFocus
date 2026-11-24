@@ -2899,6 +2899,112 @@ html[data-theme="dark"] .exam-manager-item .priority-exam-tag {
 }
 </style>
 
+
+<style id="edufocus-desktop-more-tools-polish">
+/* Desktop/laptop: make More Tools a proper item in the left workspace sidebar.
+   Tablet and phone layouts are intentionally left unchanged. */
+@media (min-width: 901px) {
+  :is(html, html[data-theme]) body .tabs #efAddonLauncher {
+    position: relative !important;
+    inset: auto !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    transform: none !important;
+    float: none !important;
+    display: flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 11px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    min-height: 48px !important;
+    height: auto !important;
+    margin: 12px 0 2px !important;
+    padding: 11px 13px !important;
+    border: 1px solid #dedbff !important;
+    border-radius: 12px !important;
+    background: linear-gradient(115deg, #f1efff 0%, #eaf6ff 100%) !important;
+    color: #5144c8 !important;
+    box-shadow: 0 5px 14px rgba(79, 70, 229, .09) !important;
+    font: inherit !important;
+    font-size: 13px !important;
+    font-weight: 750 !important;
+    line-height: 1.25 !important;
+    letter-spacing: .1px !important;
+    text-align: left !important;
+    white-space: nowrap !important;
+    cursor: pointer !important;
+    transition: background .18s ease, border-color .18s ease,
+                box-shadow .18s ease, transform .18s ease !important;
+  }
+
+  :is(html, html[data-theme]) body .tabs #efAddonLauncher:hover {
+    background: linear-gradient(115deg, #e9e5ff 0%, #def3ff 100%) !important;
+    border-color: #c8c0ff !important;
+    box-shadow: 0 8px 20px rgba(79, 70, 229, .14) !important;
+    transform: translateY(-2px) !important;
+  }
+
+  :is(html, html[data-theme]) body .tabs #efAddonLauncher .ef-more-icon {
+    display: inline-flex !important;
+    flex: 0 0 25px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 25px !important;
+    height: 25px !important;
+    border-radius: 8px !important;
+    background: #dedaff !important;
+    color: #5144c8 !important;
+  }
+
+  :is(html, html[data-theme]) body .tabs #efAddonLauncher .ef-more-icon svg {
+    display: block !important;
+    width: 16px !important;
+    height: 16px !important;
+    max-width: none !important;
+    fill: none !important;
+    stroke: currentColor !important;
+    stroke-width: 1.8 !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+  }
+
+  :is(html, html[data-theme]) body .tabs #efAddonLauncher .ef-more-label {
+    display: block !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    color: inherit !important;
+    font-size: 13px !important;
+    font-weight: 750 !important;
+    line-height: 1.25 !important;
+    text-align: left !important;
+    white-space: nowrap !important;
+  }
+
+  html[data-theme="dark"] body .tabs #efAddonLauncher {
+    color: #d8d3ff !important;
+    background: linear-gradient(115deg, #292650 0%, #20394d 100%) !important;
+    border-color: #494477 !important;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, .18) !important;
+  }
+
+  html[data-theme="dark"] body .tabs #efAddonLauncher:hover {
+    background: linear-gradient(115deg, #343064 0%, #25495b 100%) !important;
+    border-color: #6a61a9 !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .24) !important;
+  }
+
+  html[data-theme="dark"] body .tabs #efAddonLauncher .ef-more-icon {
+    background: #403b75 !important;
+    color: #d8d3ff !important;
+  }
+}
+</style>
+
 </head>
 <body>
 <div id="efLoader" role="status" aria-live="polite" aria-label="Loading EduFocus"><div class="ef-l-box"><div class="ef-l-mark" aria-hidden="true">EF</div><div class="ef-l-word">Edu<b>Focus</b></div><div class="ef-l-tag">FOCUS · PLAN · ACHIEVE</div><div class="ef-l-bar" aria-hidden="true"><i></i></div></div></div>
