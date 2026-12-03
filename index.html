@@ -3850,6 +3850,132 @@ button:hover:not(:disabled){filter:brightness(1.07)}
 }
 </style>
 
+
+<style id="edufocus-mobile-landscape-pomodoro-square-ring">
+/* Additive, touch-device-only rule. Desktop/laptop and normal views are untouched. */
+@media screen and (orientation: landscape) and (max-height: 520px) and
+       (max-width: 1100px) and (pointer: coarse) {
+  .fullscreen-stage:has(.fs-content-pomodoro) {
+    padding: max(38px, env(safe-area-inset-top))
+             max(12px, env(safe-area-inset-right))
+             max(8px, env(safe-area-inset-bottom))
+             max(12px, env(safe-area-inset-left)) !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+  }
+  .fullscreen-stage:has(.fs-content-pomodoro) .fs-content-pomodoro {
+    width: 100% !important;
+    max-width: 1200px !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: clamp(3px, 1vh, 8px) !important;
+    overflow: hidden !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial {
+    width: min(96vw, 1080px) !important;
+    height: min(60vh, 310px) !important;
+    min-height: 0 !important;
+    max-width: 100% !important;
+    aspect-ratio: auto !important;
+    flex: 0 1 auto !important;
+    margin: 0 auto !important;
+    display: grid !important;
+    place-items: center !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .pomodoro-ring {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    overflow: visible !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .pomodoro-ring circle {
+    display: none !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .pomodoro-square-track {
+    display: block !important;
+    fill: none !important;
+    stroke: var(--ef-border) !important;
+    stroke-width: 5 !important;
+    vector-effect: non-scaling-stroke;
+  }
+  .fullscreen-stage .fs-content-pomodoro .pomodoro-square-progress {
+    display: block !important;
+    fill: none !important;
+    stroke: var(--ef-primary) !important;
+    stroke-width: 7 !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+    stroke-dasharray: 1000 !important;
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--ef-primary) 42%, transparent));
+    transition: stroke-dashoffset .25s linear !important;
+    vector-effect: non-scaling-stroke;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .pomodoro-dial-content {
+    position: relative !important;
+    z-index: 2 !important;
+    width: 96% !important;
+    max-width: none !important;
+    height: 100% !important;
+    padding: 0 12px !important;
+    gap: clamp(2px, .7vh, 6px) !important;
+    justify-content: center !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .phase-chip {
+    font-size: clamp(9px, 1.8vh, 12px) !important;
+    line-height: 1.05 !important;
+    margin: 0 !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .timer-time {
+    width: 100% !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-size: clamp(72px, 22vh, 150px) !important;
+    line-height: .98 !important;
+    letter-spacing: -.055em !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .timer-ring-caption {
+    font-size: clamp(8px, 1.5vh, 10px) !important;
+    line-height: 1 !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-sub {
+    font-size: clamp(10px, 1.8vh, 13px) !important;
+    line-height: 1.1 !important;
+    margin: 0 !important;
+  }
+  .fullscreen-stage:has(.fs-content-pomodoro) .fs-controls {
+    width: auto !important;
+    flex: 0 0 auto !important;
+    gap: 8px !important;
+    margin: 0 !important;
+  }
+  .fullscreen-stage:has(.fs-content-pomodoro) .fs-controls button {
+    min-width: 94px !important;
+    min-height: 34px !important;
+    padding: 6px 12px !important;
+    font-size: 12px !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fullscreen-stage .fs-content-pomodoro .pomodoro-square-progress {
+    transition: none !important;
+  }
+}
+</style>
+
 </head>
 <body>
 <div id="efLoader" role="status" aria-live="polite" aria-label="Loading EduFocus"><div class="ef-l-box"><div class="ef-l-mark" aria-hidden="true">EF</div><div class="ef-l-word">Edu<b>Focus</b></div><div class="ef-l-tag">FOCUS · PLAN · ACHIEVE</div><div class="ef-l-bar" aria-hidden="true"><i></i></div></div></div>
@@ -5425,5 +5551,153 @@ try{window.efLoaderDone()}catch(e){}
 
 <a class="ef-skip" href="#main">Skip to main content</a>
 <div class="ef-live" id="efLive" role="status" aria-live="polite"></div>
+
+<script id="edufocus-square-ring-and-screen-wake-lock">
+(function () {
+  "use strict";
+
+  const dial = document.getElementById("pomodoroDial");
+  const svg = dial && dial.querySelector(".pomodoro-ring");
+  const circle = document.getElementById("pomodoroRingProgress");
+  const mobileLandscape = window.matchMedia(
+    "(orientation: landscape) and (max-height: 520px) and (max-width: 1100px) and (pointer: coarse)"
+  );
+
+  let squareProgress = null;
+  let squareTrack = null;
+
+  if (svg && circle) {
+    squareTrack = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    squareTrack.setAttribute("class", "pomodoro-square-track");
+    squareTrack.setAttribute("x", "9");
+    squareTrack.setAttribute("y", "9");
+    squareTrack.setAttribute("width", "302");
+    squareTrack.setAttribute("height", "302");
+    squareTrack.setAttribute("rx", "27");
+    squareTrack.setAttribute("fill", "none");
+    squareTrack.setAttribute("stroke", "none");
+    squareTrack.setAttribute("pathLength", "1000");
+
+    squareProgress = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    squareProgress.setAttribute("class", "pomodoro-square-progress");
+    squareProgress.setAttribute("x", "9");
+    squareProgress.setAttribute("y", "9");
+    squareProgress.setAttribute("width", "302");
+    squareProgress.setAttribute("height", "302");
+    squareProgress.setAttribute("rx", "27");
+    squareProgress.setAttribute("fill", "none");
+    squareProgress.setAttribute("stroke", "none");
+    squareProgress.setAttribute("pathLength", "1000");
+    squareProgress.setAttribute("stroke-dasharray", "1000");
+    squareProgress.setAttribute("stroke-dashoffset", "1000");
+    svg.append(squareTrack, squareProgress);
+
+    const updateSvgAspect = () => {
+      svg.setAttribute("preserveAspectRatio", mobileLandscape.matches ? "none" : "xMidYMid meet");
+    };
+    updateSvgAspect();
+    if (mobileLandscape.addEventListener) mobileLandscape.addEventListener("change", updateSvgAspect);
+    else mobileLandscape.addListener(updateSvgAspect);
+
+    const updateSquareProgress = () => {
+      if (!squareProgress) return;
+      const circumference = 2 * Math.PI * 145;
+      const offset = parseFloat(circle.style.strokeDashoffset);
+      if (Number.isFinite(offset)) {
+        const progress = Math.min(1, Math.max(0, 1 - offset / circumference));
+        squareProgress.style.strokeDashoffset = String(1000 * (1 - progress));
+      }
+    };
+
+    updateSquareProgress();
+    const progressObserver = new MutationObserver(updateSquareProgress);
+    progressObserver.observe(circle, { attributes: true, attributeFilter: ["style"] });
+  }
+
+  // Keep the display awake only while either timer is actively running.
+  let wakeLock = null;
+  let wakeLockPending = false;
+
+  async function syncWakeLock() {
+    const active =
+      (typeof running !== "undefined" && running) ||
+      (typeof efStopwatchRunning !== "undefined" && efStopwatchRunning) ||
+      (typeof phaseTransitioning !== "undefined" && phaseTransitioning);
+
+    if (!active) {
+      if (wakeLock) {
+        const oldLock = wakeLock;
+        wakeLock = null;
+        try { await oldLock.release(); } catch (_) {}
+      }
+      return;
+    }
+
+    if (document.visibilityState !== "visible" ||
+        !navigator.wakeLock || wakeLock || wakeLockPending) return;
+
+    wakeLockPending = true;
+    try {
+      const lock = await navigator.wakeLock.request("screen");
+      const stillActive =
+        (typeof running !== "undefined" && running) ||
+        (typeof efStopwatchRunning !== "undefined" && efStopwatchRunning) ||
+        (typeof phaseTransitioning !== "undefined" && phaseTransitioning);
+
+      if (stillActive && document.visibilityState === "visible") {
+        wakeLock = lock;
+        lock.addEventListener("release", function () {
+          if (wakeLock === lock) wakeLock = null;
+        });
+      } else {
+        try { await lock.release(); } catch (_) {}
+      }
+    } catch (_) {
+      // Graceful fallback on browsers/devices without Wake Lock support.
+    } finally {
+      wakeLockPending = false;
+    }
+  }
+
+  if (typeof window.timerRender === "function") {
+    const originalTimerRender = window.timerRender;
+    window.timerRender = function () {
+      const result = originalTimerRender.apply(this, arguments);
+      syncWakeLock();
+      return result;
+    };
+  }
+
+  if (typeof window.efStopwatchRender === "function") {
+    const originalStopwatchRender = window.efStopwatchRender;
+    window.efStopwatchRender = function () {
+      const result = originalStopwatchRender.apply(this, arguments);
+      syncWakeLock();
+      return result;
+    };
+  }
+
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible") {
+      syncWakeLock();
+    } else if (wakeLock) {
+      const oldLock = wakeLock;
+      wakeLock = null;
+      try { oldLock.release(); } catch (_) {}
+    }
+  });
+
+  window.addEventListener("pagehide", function () {
+    if (wakeLock) {
+      const oldLock = wakeLock;
+      wakeLock = null;
+      try { oldLock.release(); } catch (_) {}
+    }
+  });
+
+  syncWakeLock();
+})();
+</script>
+
 </body>
 </html>
