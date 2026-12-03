@@ -2296,21 +2296,21 @@ html[data-theme="dark"] .tabs .tab:focus-visible {
 </style>
 
 <style id="edufocus-buzzy-assistant-styles">
-#buzzyRoot{--bz-bg:#fff;--bz-panel:#f7f9ff;--bz-text:#17233b;--bz-muted:#64748b;--bz-line:#e1e8f3;--bz-blue:#4263eb;--bz-yellow:#ffd34e;position:fixed;right:22px;bottom:22px;z-index:99990;font-family:inherit;color:var(--bz-text)}
+#buzzyRoot{--bz-bg:#fff;--bz-panel:#f7f9ff;--bz-text:#17233b;--bz-muted:#64748b;--bz-line:#e1e8f3;--bz-blue:#2563eb;--bz-yellow:#70e1df;position:fixed;right:22px;bottom:22px;z-index:99990;font-family:inherit;color:var(--bz-text)}
 #buzzyRoot *{box-sizing:border-box}
-html[data-theme="dark"] #buzzyRoot{--bz-bg:#172338;--bz-panel:#202f47;--bz-text:#eef4ff;--bz-muted:#b7c5d9;--bz-line:#34445e;--bz-blue:#8bb5ff;--bz-yellow:#ffd34e}
-#buzzyLauncher{width:66px;height:66px;border:0;border-radius:22px;background:linear-gradient(145deg,#fff4c6,#ffd34e);box-shadow:0 10px 30px rgba(23,35,59,.22);display:grid;place-items:center;cursor:pointer;position:relative;transition:transform .2s,box-shadow .2s}
-#buzzyLauncher:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(23,35,59,.28)}
+html[data-theme="dark"] #buzzyRoot{--bz-bg:#172338;--bz-panel:#202f47;--bz-text:#eef4ff;--bz-muted:#b7c5d9;--bz-line:#34445e;--bz-blue:#8bb5ff;--bz-yellow:#70e1df}
+#buzzyLauncher{width:66px;height:66px;border:1px solid rgba(125,211,252,.38);border-radius:22px;background:linear-gradient(145deg,#19345c,#0b172b);box-shadow:0 10px 30px rgba(23,35,59,.28),0 0 22px rgba(56,189,248,.16);display:grid;place-items:center;cursor:pointer;position:relative;transition:transform .2s,box-shadow .2s}
+#buzzyLauncher:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(23,35,59,.32),0 0 28px rgba(56,189,248,.24)}
 #buzzyLauncher:focus-visible,#buzzyRoot button:focus-visible{outline:3px solid var(--bz-blue);outline-offset:3px}
 #buzzyLauncher svg{width:52px;height:52px}
-#buzzyLauncher:after{content:"";position:absolute;right:-2px;top:-3px;width:13px;height:13px;border-radius:50%;background:#20b486;border:3px solid #fff}
+#buzzyLauncher:after{content:"";position:absolute;right:-2px;top:-3px;width:13px;height:13px;border-radius:50%;background:#20b486;border:3px solid var(--bz-bg)}
 #buzzyHint{position:absolute;right:76px;bottom:13px;background:var(--bz-bg);color:var(--bz-text);border:1px solid var(--bz-line);border-radius:13px;padding:9px 12px;white-space:nowrap;font-size:12px;font-weight:750;box-shadow:0 7px 22px rgba(15,23,42,.12);pointer-events:none}
 #buzzyPanel{position:absolute;right:0;bottom:78px;width:min(360px,calc(100vw - 32px));background:var(--bz-bg);border:1px solid var(--bz-line);border-radius:20px;box-shadow:0 18px 55px rgba(15,23,42,.22);overflow:hidden;display:none}
 #buzzyPanel.bz-open{display:block;animation:buzzyPop .2s ease-out}
 @keyframes buzzyPop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
-.bz-head{display:flex;align-items:center;gap:11px;padding:14px 15px;background:linear-gradient(110deg,#fff4c6,#fff 75%);border-bottom:1px solid #f0e6c4;color:#17233b}
-html[data-theme="dark"] .bz-head{background:linear-gradient(110deg,#3b3b36,#202f47 80%);border-bottom-color:var(--bz-line);color:var(--bz-text)}
-.bz-avatar{width:43px;height:43px;border-radius:14px;background:#ffedab;display:grid;place-items:center;flex:0 0 auto}
+.bz-head{display:flex;align-items:center;gap:11px;padding:14px 15px;background:linear-gradient(110deg,#eaf4ff,#fff 78%);border-bottom:1px solid #dce9f8;color:#17233b}
+html[data-theme="dark"] .bz-head{background:linear-gradient(110deg,#19345c,#202f47 80%);border-bottom-color:var(--bz-line);color:var(--bz-text)}
+.bz-avatar{width:43px;height:43px;border-radius:14px;background:linear-gradient(145deg,#19345c,#0b172b);border:1px solid rgba(125,211,252,.35);display:grid;place-items:center;flex:0 0 auto;box-shadow:0 4px 12px rgba(15,23,42,.14)}
 .bz-avatar svg{width:39px;height:39px}
 .bz-headcopy{min-width:0;flex:1}.bz-name{font-weight:850;font-size:14px;line-height:1.2}.bz-sub{font-size:11px;opacity:.72;margin-top:3px}
 .bz-close{border:0;background:transparent;color:inherit;font-size:21px;cursor:pointer;width:30px;height:30px;border-radius:9px}
@@ -2324,7 +2324,7 @@ html[data-theme="dark"] .bz-head{background:linear-gradient(110deg,#3b3b36,#202f
 html[data-theme="dark"] .bz-action.primary{color:#10203a}
 .bz-action:hover{filter:brightness(.97);transform:translateY(-1px)}
 .bz-progress{height:4px;background:var(--bz-line);border-radius:9px;margin-top:14px;overflow:hidden}
-.bz-progress span{height:100%;display:block;background:linear-gradient(90deg,#ffd34e,#4263eb);width:0;transition:width .2s}
+.bz-progress span{height:100%;display:block;background:linear-gradient(90deg,#70e1df,#4263eb);width:0;transition:width .2s}
 .bz-foot{padding:9px 15px;border-top:1px solid var(--bz-line);font-size:10px;color:var(--bz-muted);display:flex;justify-content:space-between;gap:8px}
 @media(max-width:520px){#buzzyRoot{right:14px;bottom:14px}#buzzyLauncher{width:60px;height:60px;border-radius:20px}#buzzyHint{display:none}#buzzyPanel{bottom:70px;right:-2px;width:min(350px,calc(100vw - 24px))}}
 @media(prefers-reduced-motion:reduce){#buzzyPanel.bz-open{animation:none}#buzzyLauncher{transition:none}}
@@ -3005,6 +3005,777 @@ html[data-theme="dark"] .exam-manager-item .priority-exam-tag {
 }
 </style>
 
+
+
+<style id="ef-targeted-header-timer-refinements">
+/* Targeted refinements only: header pill and Focus Timer controls. */
+.top .header-actions > #localZonePill{display:none!important}
+#timerTab .focus-mode-switch{gap:8px;margin:2px auto 14px}
+#timerTab .focus-mode-btn,
+#pomodoroPanel .timer-actions button,
+#pomodoroPanel .presets .preset,
+#pomodoroPanel #setCustom,
+#stopwatchPanel .stopwatch-actions button{
+  min-height:40px!important;
+  min-width:0!important;
+  padding:9px 14px!important;
+  border-radius:11px!important;
+  font-size:13px!important;
+  line-height:1.15!important;
+  font-weight:750!important;
+  letter-spacing:.01em!important;
+  box-shadow:0 4px 12px rgba(0,0,0,.10)!important;
+  transition:transform .16s ease,box-shadow .16s ease,filter .16s ease!important;
+}
+#timerTab .focus-mode-btn{min-width:124px!important;padding-inline:16px!important}
+#pomodoroPanel .timer-actions,
+#stopwatchPanel .stopwatch-actions{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap}
+#pomodoroPanel .timer-actions button,
+#stopwatchPanel .stopwatch-actions button{min-width:96px!important}
+#pomodoroPanel .presets{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+#pomodoroPanel .presets .preset{min-width:76px!important;min-height:34px!important;padding:7px 12px!important;font-size:12px!important}
+#pomodoroPanel #setCustom{min-height:36px!important;padding:8px 12px!important}
+#timerTab .focus-mode-btn:hover,
+#pomodoroPanel .timer-actions button:hover,
+#pomodoroPanel .presets .preset:hover,
+#pomodoroPanel #setCustom:hover,
+#stopwatchPanel .stopwatch-actions button:hover{transform:translateY(-1px);filter:brightness(1.06)}
+#timerTab button:focus-visible{outline:3px solid color-mix(in srgb,var(--ef-primary) 65%,white)!important;outline-offset:2px!important}
+
+/* Fullscreen base: use the actual mobile viewport and allow safe scrolling. */
+.fullscreen-stage:has(.fs-content-pomodoro),
+.fullscreen-stage:has(.fs-content-stopwatch){
+  width:100vw!important;width:100dvw!important;
+  height:100vh!important;height:100dvh!important;
+  min-height:0!important;max-height:none!important;
+  overflow-x:hidden!important;overflow-y:auto!important;
+  overscroll-behavior:contain!important;
+  padding:clamp(38px,6vh,58px) clamp(12px,3vw,30px) 14px!important;
+}
+.fullscreen-stage:has(.fs-content-pomodoro) .fs-content,
+.fullscreen-stage:has(.fs-content-stopwatch) .fs-content{min-height:0!important;max-height:none!important;flex:0 0 auto!important;margin:auto!important}
+.fullscreen-stage:has(.fs-content-pomodoro) .fs-exit,
+.fullscreen-stage:has(.fs-content-stopwatch) .fs-exit{
+  top:max(8px,env(safe-area-inset-top))!important;
+  right:max(8px,env(safe-area-inset-right))!important;
+  width:38px!important;height:38px!important;min-width:38px!important;
+  padding:0!important;z-index:100001!important;
+}
+.fullscreen-stage:has(.fs-content-pomodoro) .fs-controls,
+.fullscreen-stage:has(.fs-content-stopwatch) .fs-controls{width:100%;gap:8px!important;flex-wrap:wrap!important}
+.fullscreen-stage:has(.fs-content-pomodoro) .fs-controls button,
+.fullscreen-stage:has(.fs-content-stopwatch) .fs-controls button{
+  min-height:42px!important;min-width:96px!important;
+  padding:9px 14px!important;font-size:13px!important;
+  border-radius:11px!important;line-height:1.15!important;
+}
+.fullscreen-stage .fs-content-stopwatch .fs-time{
+  min-height:clamp(90px,20vh,190px)!important;
+  padding:12px 8px!important;
+  font-size:clamp(44px,11vw,100px)!important;
+  white-space:nowrap!important;
+}
+.fullscreen-stage .fs-content-pomodoro .fs-time{
+  min-height:clamp(100px,21vh,190px)!important;
+  padding:12px 8px!important;
+  font-size:clamp(48px,12vw,104px)!important;
+}
+.fullscreen-stage .fs-content-pomodoro .focus-subject{width:min(100%,520px);margin:0 auto}
+.fullscreen-stage .fs-content-pomodoro .focus-subject label{display:block;margin-bottom:4px;font-size:11px}
+.fullscreen-stage .fs-content-pomodoro .focus-subject input{min-height:36px!important;padding:7px 10px!important;font-size:13px!important}
+.fullscreen-stage .fs-content-pomodoro .presets{display:flex!important;justify-content:center;gap:7px!important;flex-wrap:wrap}
+.fullscreen-stage .fs-content-pomodoro .presets button{min-height:34px!important;padding:7px 12px!important;font-size:12px!important}
+.fullscreen-stage .fs-content-pomodoro .timer-settings{display:flex!important;align-items:center;justify-content:center;gap:7px 9px!important;flex-wrap:wrap;width:100%;margin:0!important}
+.fullscreen-stage .fs-content-pomodoro .timer-settings label{font-size:11px!important;margin:0!important}
+.fullscreen-stage .fs-content-pomodoro .timer-settings input{width:66px!important;min-height:34px!important;padding:6px!important;font-size:12px!important}
+.fullscreen-stage .fs-content-pomodoro .progress{width:min(100%,560px);margin:0 auto!important}
+.fullscreen-stage .fs-content-pomodoro #timerNote{font-size:11px!important;margin:0!important;text-align:center}
+
+@media screen and (orientation:landscape) and (max-height:650px){
+  .fullscreen-stage:has(.fs-content-pomodoro),
+  .fullscreen-stage:has(.fs-content-stopwatch){
+    justify-content:flex-start!important;
+    padding:42px max(14px,env(safe-area-inset-right)) 8px max(14px,env(safe-area-inset-left))!important;
+    gap:4px!important;
+  }
+  .fullscreen-stage:has(.fs-content-pomodoro) .fs-content,
+  .fullscreen-stage:has(.fs-content-stopwatch) .fs-content{width:100%!important;max-width:1100px!important;gap:5px!important;margin:auto!important}
+  .fullscreen-stage .fs-content-pomodoro{
+    display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    grid-template-rows:auto auto auto auto auto auto;align-content:center;align-items:center;
+    column-gap:12px!important;row-gap:5px!important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-phase-badge,
+  .fullscreen-stage .fs-content-pomodoro .fs-sub,
+  .fullscreen-stage .fs-content-pomodoro .fs-time,
+  .fullscreen-stage .fs-content-pomodoro .fs-controls,
+  .fullscreen-stage .fs-content-pomodoro .timer-settings,
+  .fullscreen-stage .fs-content-pomodoro .progress,
+  .fullscreen-stage .fs-content-pomodoro #timerNote{grid-column:1/-1!important}
+  .fullscreen-stage .fs-content-pomodoro .fs-phase-badge{margin:0 auto!important;padding:5px 12px!important;font-size:10px!important}
+  .fullscreen-stage .fs-content-pomodoro .fs-sub{font-size:12px!important;line-height:1.2!important}
+  .fullscreen-stage .fs-content-pomodoro .fs-time{min-height:0!important;height:auto!important;padding:7px!important;font-size:clamp(42px,12vh,76px)!important;border-radius:15px!important}
+  .fullscreen-stage .fs-content-pomodoro .focus-subject{grid-column:1!important;width:100%!important}
+  .fullscreen-stage .fs-content-pomodoro .presets{grid-column:2!important;align-self:end}
+  .fullscreen-stage .fs-content-pomodoro .pomodoro-guide{display:none!important}
+  .fullscreen-stage .fs-content-pomodoro .fs-controls{gap:7px!important;margin:0!important}
+  .fullscreen-stage .fs-controls button{min-width:clamp(82px,13vw,118px)!important;min-height:36px!important;padding:7px 10px!important;font-size:12px!important}
+  .fullscreen-stage .fs-content-pomodoro .timer-settings{gap:5px 7px!important}
+  .fullscreen-stage .fs-content-pomodoro .timer-settings label{font-size:10px!important}
+  .fullscreen-stage .fs-content-pomodoro .timer-settings input{width:54px!important;min-height:30px!important}
+  .fullscreen-stage .fs-content-pomodoro .timer-settings button{min-height:30px!important;padding:6px 9px!important;font-size:11px!important}
+  .fullscreen-stage .fs-content-pomodoro .progress{height:5px!important}
+  .fullscreen-stage .fs-content-pomodoro #timerNote{font-size:10px!important}
+
+  .fullscreen-stage .fs-content-stopwatch{
+    display:grid!important;grid-template-columns:minmax(0,1.5fr) minmax(190px,.8fr)!important;
+    grid-template-rows:auto 1fr auto auto;align-content:center;align-items:center;
+    column-gap:clamp(12px,3vw,34px)!important;row-gap:6px!important;
+  }
+  .fullscreen-stage .fs-content-stopwatch .stopwatch-heading{grid-column:1/-1!important;font-size:13px!important}
+  .fullscreen-stage .fs-content-stopwatch .fs-time{grid-column:1!important;grid-row:2/4!important;width:100%!important;min-height:0!important;height:auto!important;padding:12px 6px!important;font-size:clamp(48px,14vh,104px)!important;border-radius:16px!important}
+  .fullscreen-stage .fs-content-stopwatch .fs-controls{grid-column:2!important;grid-row:2!important;flex-direction:column!important;align-self:center}
+  .fullscreen-stage .fs-content-stopwatch .fs-controls button{width:100%!important;min-width:0!important;min-height:36px!important;padding:7px 9px!important;font-size:12px!important}
+  .fullscreen-stage .fs-content-stopwatch .stopwatch-laps{grid-column:2!important;grid-row:3!important;width:100%!important;max-height:13vh!important;margin:0!important;overflow:auto!important;font-size:11px!important}
+  .fullscreen-stage .fs-content-stopwatch .stopwatch-laps li{padding:4px 7px!important;gap:5px!important}
+  .fullscreen-stage .fs-content-stopwatch .stopwatch-note{grid-column:1/-1!important;font-size:10px!important;margin:0!important}
+}
+
+@media(max-width:520px) and (orientation:portrait){
+  #timerTab .focus-mode-btn{flex:1 1 0;min-width:0!important;padding:9px 8px!important;font-size:12px!important}
+  #pomodoroPanel .timer-actions button,
+  #stopwatchPanel .stopwatch-actions button{flex:1 1 0;min-width:0!important;padding:9px 8px!important;font-size:12px!important}
+  .fullscreen-stage .fs-content-stopwatch .fs-time{font-size:clamp(40px,12vw,66px)!important}
+  .fullscreen-stage .fs-content-pomodoro .fs-time{font-size:clamp(46px,13vw,78px)!important}
+}
+
+
+/* Pomodoro priority view: timer first, no subject field, no page scrolling. */
+.fullscreen-stage:has(.fs-content-pomodoro){
+  overflow:hidden!important;
+  overscroll-behavior:none!important;
+  touch-action:pan-x!important;
+  padding: max(42px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))!important;
+  justify-content:center!important;
+}
+.fullscreen-stage:has(.fs-content-pomodoro) .fs-content-pomodoro{
+  width:min(100%,1200px)!important;
+  height:100%!important;min-height:0!important;max-height:100%!important;
+  flex:1 1 auto!important;margin:0 auto!important;padding:0!important;
+  display:flex!important;flex-direction:column!important;
+  align-items:center!important;justify-content:center!important;
+  gap:clamp(8px,2.2vh,20px)!important;overflow:hidden!important;
+}
+.fullscreen-stage .fs-content-pomodoro .focus-subject,
+.fullscreen-stage .fs-content-pomodoro .presets,
+.fullscreen-stage .fs-content-pomodoro .timer-settings,
+.fullscreen-stage .fs-content-pomodoro .pomodoro-guide,
+.fullscreen-stage .fs-content-pomodoro #timerNote{display:none!important}
+.fullscreen-stage .fs-content-pomodoro .fs-phase-badge{margin:0!important;font-size:clamp(11px,1.5vw,15px)!important}
+.fullscreen-stage .fs-content-pomodoro .fs-sub{font-size:clamp(12px,1.7vw,18px)!important;margin:0!important}
+.fullscreen-stage .fs-content-pomodoro .fs-time{
+  width:min(100%,1120px)!important;min-height:0!important;height:auto!important;
+  flex:0 1 auto!important;padding:clamp(10px,2.5vh,24px) 8px!important;
+  font-size:clamp(68px,16vw,176px)!important;line-height:1!important;
+  white-space:nowrap!important;overflow:visible!important;
+}
+.fullscreen-stage .fs-content-pomodoro .progress{width:min(82%,760px)!important;height:7px!important;flex:0 0 auto!important;margin:0!important}
+.fullscreen-stage:has(.fs-content-pomodoro) .fs-controls{width:auto!important;flex:0 0 auto!important;gap:clamp(8px,2vw,18px)!important}
+.fullscreen-stage:has(.fs-content-pomodoro) .fs-controls button{min-width:clamp(104px,13vw,156px)!important;min-height:46px!important;padding:10px 18px!important;font-size:clamp(13px,1.6vw,17px)!important}
+@media screen and (orientation:landscape) and (max-height:650px){
+  .fullscreen-stage:has(.fs-content-pomodoro){padding:max(34px,env(safe-area-inset-top)) 18px max(8px,env(safe-area-inset-bottom))!important}
+  .fullscreen-stage:has(.fs-content-pomodoro) .fs-content-pomodoro{gap:clamp(3px,1.2vh,9px)!important}
+  .fullscreen-stage .fs-content-pomodoro .fs-phase-badge{padding:5px 12px!important}
+  .fullscreen-stage .fs-content-pomodoro .fs-sub{font-size:12px!important}
+  .fullscreen-stage .fs-content-pomodoro .fs-time{font-size:clamp(86px,27vh,178px)!important;padding:2px 8px!important}
+  .fullscreen-stage .fs-content-pomodoro .progress{height:5px!important}
+  .fullscreen-stage:has(.fs-content-pomodoro) .fs-controls button{min-height:38px!important;padding:6px 14px!important}
+}
+@media screen and (max-width:700px) and (orientation:portrait){
+  .fullscreen-stage .fs-content-pomodoro .fs-time{font-size:clamp(64px,19vw,124px)!important}
+}
+</style>
+
+
+
+<style id="edufocus-unified-design-system">
+
+/* ===== EduFocus unified premium UI system (non-destructive layer) ===== */
+:root{
+  --ef-accent:#8b5cf6;--ef-accent-2:#6d5dfc;--ef-accent-soft:rgba(139,92,246,.14);
+  --ef-radius:18px;--ef-radius-sm:12px;
+  --ef-ease:cubic-bezier(.2,.75,.25,1);
+  --ef-ring:0 0 0 3px rgba(139,92,246,.24);
+}
+html:not([data-theme="dark"]){
+  --ef-surface:#fff;--ef-surface-2:#f7f7fc;--ef-border:#e5e3f0;
+  --ef-shadow:0 10px 28px rgba(31,25,66,.055);
+}
+html[data-theme="dark"]{
+  --ef-surface:#111a2c;--ef-surface-2:#17243a;--ef-border:rgba(155,169,204,.17);
+  --ef-shadow:0 14px 34px rgba(0,0,0,.19);
+}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{letter-spacing:.005em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button,.input,select,textarea{font-family:inherit}
+button{transition:transform .18s var(--ef-ease),box-shadow .18s var(--ef-ease),background-color .18s var(--ef-ease),border-color .18s var(--ef-ease),color .18s var(--ef-ease),opacity .18s ease}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:none;box-shadow:var(--ef-ring)!important}
+@media(hover:hover){button:not(:disabled):hover{transform:translateY(-1px)}}
+button:disabled{transform:none!important}
+.primary,.ef-btn:not(.ef-secondary){box-shadow:0 5px 14px rgba(109,93,252,.16)}
+.secondary,.ef-secondary{border-radius:12px}
+.input,select,textarea,.ef-field input,.ef-field select,.ef-field textarea{
+  border-radius:12px;transition:border-color .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.input:focus,select:focus,textarea:focus,.ef-field input:focus,.ef-field select:focus,.ef-field textarea:focus{border-color:var(--ef-accent)!important;box-shadow:var(--ef-ring)!important;outline:none}
+.card,.ef-card,.lab-card{
+  border-radius:var(--ef-radius)!important;
+  box-shadow:var(--ef-shadow)!important;
+  transition:border-color .2s ease,box-shadow .2s ease,transform .2s var(--ef-ease);
+}
+.card .section-title,.ef-card .section-title,.lab-card .section-title{letter-spacing:-.015em}
+.section-title{line-height:1.3}
+.hint,.ef-muted{line-height:1.65}
+.pill,.task-tag,.ef-status{border-radius:999px}
+.top{align-items:center}
+.brand h1{letter-spacing:-.035em}
+.logo{box-shadow:0 7px 18px rgba(109,93,252,.16)}
+.intro h2{letter-spacing:-.045em}
+.tabs{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.tabs .tab{transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+.tab-panel{animation:efPanelIn .24s var(--ef-ease) both}
+@keyframes efPanelIn{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.home-kpi-card,.dash-kpi,.count-box,.chart-wrap,.task-item,.hub-item,.gami-stat{
+  border-radius:15px!important;transition:border-color .18s ease,background .18s ease,transform .18s var(--ef-ease);
+}
+.home-kpi-card:hover,.hub-item:hover{transform:translateY(-2px)}
+.progress,.goal-mini-track{border-radius:999px;overflow:hidden}
+.progress>div,.goal-mini-fill{border-radius:inherit}
+:where(.card,.ef-card,.lab-card) :where(input,select,textarea){max-width:100%}
+:where(.field-row,.task-form,.timer-actions,.lab-actions,.backup-actions){row-gap:9px}
+:where(.empty,.hub-empty){border-radius:14px}
+:where(.home-panel-head,.chart-head){gap:12px}
+:where(.home-panel-head h3,.chart-head strong){letter-spacing:-.02em}
+#buzzyRoot{filter:drop-shadow(0 8px 20px rgba(17,24,39,.12))}
+@media(max-width:760px){
+  .wrap{width:min(100% - 28px,680px);padding-top:18px}
+  .top{gap:10px;margin-bottom:18px}
+  .brand{gap:9px;min-width:0}
+  .brand h1{font-size:18px}
+  .intro{margin:8px 0 18px}
+  .grid{gap:12px}
+  .card,.ef-card,.lab-card{padding:16px!important;border-radius:16px!important}
+  .dash-kpis{gap:9px}
+  .home-main-grid{gap:12px}
+  .section-title{font-size:16px;margin-bottom:12px}
+  .field-row>*{min-width:0}
+}
+@media(max-width:420px){
+  .wrap{width:calc(100% - 22px)}
+  .brand p{font-size:10px}
+  .logo{width:40px;height:40px;border-radius:13px}
+  .card,.ef-card,.lab-card{padding:14px!important}
+  .dash-kpis{gap:7px}
+  .dash-kpi{padding:11px}
+  .dash-kpi .kpi-label{font-size:10px}
+  .dash-kpi strong{font-size:21px}
+  .task-form button,.field-row button{min-height:42px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+/* Fullscreen timer layouts remain controlled by their existing dedicated rules. */
+
+</style>
+
+<!-- Existing timer refinements moved into the document head; original rules preserved. -->
+<style id="edufocus-pomodoro-reference-design">
+/* Screenshot-inspired timer: quiet navy surface, segmented modes and a clear circular countdown. */
+#pomodoroPanel{display:flex;flex-direction:column;align-items:center;gap:clamp(12px,2.2vh,20px);padding:clamp(22px,3vw,34px) 16px 24px!important;}
+#pomodoroPanel .timer-mode-tabs{display:flex;align-items:center;justify-content:center;gap:4px;padding:5px;background:var(--ef-bg-elevated);border:1px solid var(--ef-border);border-radius:999px;width:min(100%,440px);}
+#pomodoroPanel .timer-mode{border:0!important;background:transparent!important;color:var(--ef-muted)!important;border-radius:999px!important;padding:11px clamp(12px,2vw,22px)!important;min-height:42px!important;font-size:clamp(11px,1.35vw,14px)!important;font-weight:800!important;box-shadow:none!important;white-space:nowrap;}
+#pomodoroPanel .timer-mode.active{background:var(--ef-primary)!important;color:#fff!important;box-shadow:0 5px 18px color-mix(in srgb,var(--ef-primary) 35%,transparent)!important;}
+#pomodoroPanel .timer-sub{font-size:12px!important;letter-spacing:.12em;text-transform:uppercase;color:var(--ef-muted)!important;margin:0!important;}
+.pomodoro-dial,.stopwatch-dial{position:relative;width:min( min(76vw,430px), 54vh);width:min(430px, min(76vw,54vh));aspect-ratio:1;display:grid;place-items:center;margin:2px auto 4px;isolation:isolate;}
+.pomodoro-dial:before,.stopwatch-dial:before{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle at 35% 25%,color-mix(in srgb,var(--ef-surface-2) 85%,var(--ef-primary) 15%),var(--ef-bg-elevated) 72%);box-shadow:inset 0 14px 35px rgba(0,0,0,.18),0 14px 42px rgba(0,0,0,.12);z-index:-1;}
+.pomodoro-ring,.stopwatch-ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:rotate(-90deg);}
+.pomodoro-ring circle,.stopwatch-ring circle{fill:none;stroke-width:7;}
+.pomodoro-ring .ring-track,.stopwatch-ring .ring-track{stroke:color-mix(in srgb,var(--ef-muted) 16%,transparent);}
+.pomodoro-ring .ring-progress{stroke:var(--ef-primary);stroke-width:8;stroke-linecap:round;filter:drop-shadow(0 0 7px color-mix(in srgb,var(--ef-primary) 42%,transparent));transition:stroke-dashoffset .25s linear;}
+.pomodoro-dial-content{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:82%;text-align:center;}
+#pomodoroPanel .phase-chip{margin:0!important;background:transparent!important;border:0!important;box-shadow:none!important;color:var(--ef-muted)!important;font-size:11px!important;letter-spacing:.18em!important;padding:0!important;}
+#pomodoroPanel .timer-time{font-size:clamp(64px,11vw,clamp(78px,12vw,112px))!important;font-weight:850!important;line-height:1!important;letter-spacing:-.055em!important;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.timer-ring-caption{font-size:10px;font-weight:900;letter-spacing:.42em;color:var(--ef-muted);padding-left:.42em;}
+#pomodoroPanel .presets{margin:0!important;}
+#pomodoroPanel .timer-actions{margin-top:2px;}
+#stopwatchPanel{display:flex;flex-direction:column;align-items:center;gap:12px;}
+.stopwatch-dial{width:min(430px,min(76vw,54vh));}
+.stopwatch-ring .ring-progress{stroke:var(--ef-primary);stroke-width:8;stroke-linecap:round;stroke-dasharray:911.062 911.062;stroke-dashoffset:911.062;opacity:.98;transition:stroke-dashoffset .08s linear;filter:drop-shadow(0 0 7px color-mix(in srgb,var(--ef-primary) 42%,transparent));}
+.stopwatch-display{position:relative;z-index:1;font-size:clamp(44px,8vw,76px)!important;letter-spacing:-.045em!important;padding:0!important;line-height:1!important;white-space:nowrap;}
+.stopwatch-heading{letter-spacing:.2em;text-transform:uppercase;font-size:11px!important;}
+.fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial,.fullscreen-stage .fs-content-stopwatch .fs-stopwatch-dial{width:min( min(76vw,430px), 54vh);width:min(430px,min(76vw,54vh));margin:0 auto;}
+.fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .timer-time{font-size:clamp(68px,11vw,clamp(84px,13vh,128px))!important;min-height:0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;}
+.fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .phase-chip{font-size:11px!important;}
+.fullscreen-stage .fs-content-stopwatch .fs-stopwatch-dial .stopwatch-display{font-size:clamp(46px,8vw,82px)!important;min-height:0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;}
+.fullscreen-stage:has(.fs-content-pomodoro),.fullscreen-stage:has(.fs-content-stopwatch){background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--ef-primary) 17%,transparent),transparent 62%),var(--ef-bg)!important;}
+@media(max-width:600px){#pomodoroPanel .timer-mode{padding:10px 11px!important;font-size:10px!important;}.pomodoro-dial,.stopwatch-dial{width:min(78vw,360px);}.timer-ring-caption{letter-spacing:.3em;}}
+@media(orientation:landscape) and (max-height:520px){.fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial,.fullscreen-stage .fs-content-stopwatch .fs-stopwatch-dial{width:min(56vh,300px)!important;}.fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .timer-time{font-size:clamp(52px,10vh,82px)!important;}.fullscreen-stage .fs-content-stopwatch .fs-stopwatch-dial .stopwatch-display{font-size:clamp(38px,8vh,64px)!important;}.fullscreen-stage:has(.fs-content-pomodoro),.fullscreen-stage:has(.fs-content-stopwatch){padding-top:42px!important;gap:6px!important;}}
+</style>
+
+<style id="edufocus-timer-layout-fixes">
+/* Respect the hidden attribute: only the selected timer panel may be visible. */
+#pomodoroPanel[hidden],
+#stopwatchPanel[hidden] {
+  display: none !important;
+}
+
+/* Stopwatch is intentionally a clean digital readout, without a circular ring. */
+#stopwatchPanel .stopwatch-dial {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: clamp(112px, 18vw, 190px);
+  height: auto !important;
+  aspect-ratio: auto !important;
+  display: grid !important;
+  place-items: center !important;
+  margin: clamp(12px, 2.5vh, 24px) auto !important;
+  overflow: visible !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+#stopwatchPanel .stopwatch-dial::before { display: none !important; }
+#stopwatchPanel .stopwatch-display {
+  width: 100%;
+  text-align: center;
+  font-size: clamp(42px, 8vw, 78px) !important;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.045em !important;
+  white-space: nowrap;
+}
+
+/* Keep the Pomodoro ring fully inside its dial in the regular (non-fullscreen) page. */
+#pomodoroPanel,
+#pomodoroPanel .pomodoro-dial,
+#pomodoroPanel .pomodoro-dial-content {
+  overflow: visible !important;
+}
+#pomodoroPanel .pomodoro-dial {
+  box-sizing: border-box !important;
+  width: min(400px, min(68vw, 48vh)) !important;
+  max-width: 100% !important;
+  flex: 0 0 auto !important;
+  margin: 8px auto 10px !important;
+}
+#pomodoroPanel .pomodoro-ring {
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+#pomodoroPanel .timer-time {
+  max-width: 100%;
+  font-size: clamp(58px, 10vw, 100px) !important;
+}
+@media (max-width: 600px) {
+  #pomodoroPanel .pomodoro-dial {
+    width: min(78vw, 330px) !important;
+  }
+  #pomodoroPanel .timer-time {
+    font-size: clamp(54px, 12vw, 76px) !important;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  #pomodoroPanel .pomodoro-dial {
+    width: min(42vh, 260px) !important;
+  }
+  #pomodoroPanel .timer-time {
+    font-size: clamp(42px, 8vh, 64px) !important;
+  }
+}
+
+/* The card and timer face must not crop the outer edge of the Pomodoro ring. */
+.timer-grid .timer,
+#pomodoroPanel.timer-face,
+#pomodoroPanel .pomodoro-dial {
+  overflow: visible !important;
+  min-width: 0;
+}
+</style>
+
+<style id="edufocus-normal-timer-spacing">
+/* NORMAL PAGE: give the Pomodoro digits breathing room inside the progress ring. */
+#pomodoroPanel .pomodoro-dial {
+  width: min(360px, min(66vw, 44vh)) !important;
+  margin: 14px auto 18px !important;
+  box-sizing: border-box !important;
+}
+#pomodoroPanel .pomodoro-ring {
+  inset: 9px !important;
+  width: calc(100% - 18px) !important;
+  height: calc(100% - 18px) !important;
+}
+#pomodoroPanel .pomodoro-dial-content {
+  width: 70% !important;
+  max-width: 260px !important;
+  gap: 12px !important;
+  padding: 8px 0 !important;
+  box-sizing: border-box !important;
+}
+#pomodoroPanel .timer-time {
+  font-size: clamp(48px, 7.4vw, 82px) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -.06em !important;
+  max-width: 100% !important;
+}
+#pomodoroPanel .phase-chip,
+#pomodoroPanel .timer-ring-caption {
+  max-width: 100%;
+  white-space: normal !important;
+}
+
+/* NORMAL PAGE: stopwatch has no ring/circular plate; keep the digits clear. */
+#stopwatchPanel .stopwatch-dial {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 104px !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  margin: 16px auto 18px !important;
+  padding: 12px 8px !important;
+  display: grid !important;
+  place-items: center !important;
+  overflow: visible !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+#stopwatchPanel .stopwatch-dial::before {
+  content: none !important;
+  display: none !important;
+}
+#stopwatchPanel .stopwatch-display {
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+  font-size: clamp(40px, 6.5vw, 68px) !important;
+  line-height: 1.12 !important;
+  letter-spacing: -.045em !important;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  #pomodoroPanel .pomodoro-dial {
+    width: min(78vw, 320px) !important;
+    margin: 12px auto 16px !important;
+  }
+  #pomodoroPanel .pomodoro-dial-content {
+    width: 72% !important;
+    gap: 10px !important;
+  }
+  #pomodoroPanel .timer-time {
+    font-size: clamp(46px, 11vw, 70px) !important;
+  }
+  #stopwatchPanel .stopwatch-display {
+    font-size: clamp(38px, 9vw, 58px) !important;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  #pomodoroPanel .pomodoro-dial {
+    width: min(42vh, 250px) !important;
+    margin: 6px auto 8px !important;
+  }
+  #pomodoroPanel .pomodoro-dial-content {
+    gap: 7px !important;
+  }
+  #pomodoroPanel .timer-time {
+    font-size: clamp(38px, 7vh, 56px) !important;
+  }
+  #stopwatchPanel .stopwatch-dial {
+    min-height: 72px !important;
+    margin: 6px auto 8px !important;
+  }
+  #stopwatchPanel .stopwatch-display {
+    font-size: clamp(34px, 7vh, 52px) !important;
+  }
+}
+</style>
+
+<style id="edufocus-timer-balanced-redesign">
+/* POMODORO — normal page: larger dial, comfortable inner safe area, no clipping. */
+#pomodoroPanel .pomodoro-dial {
+  position: relative !important;
+  display: grid !important;
+  place-items: center !important;
+  box-sizing: border-box !important;
+  width: min(410px, 78vw) !important;
+  max-width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  height: auto !important;
+  margin: 18px auto 22px !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+#pomodoroPanel .pomodoro-ring {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+#pomodoroPanel .pomodoro-dial-content {
+  position: relative !important;
+  z-index: 2 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: clamp(9px, 1.4vw, 14px) !important;
+  width: 78% !important;
+  max-width: 318px !important;
+  min-width: 0 !important;
+  padding: 12px 4px !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
+  text-align: center !important;
+  overflow: visible !important;
+}
+#pomodoroPanel .phase-chip,
+#pomodoroPanel .timer-ring-caption {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  text-align: center !important;
+  line-height: 1.35 !important;
+}
+#pomodoroPanel .phase-chip {
+  font-size: clamp(9px, 1vw, 11px) !important;
+  letter-spacing: .12em !important;
+}
+#pomodoroPanel .timer-time {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: clamp(58px, 9vw, 94px) !important;
+  font-weight: 850 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -.045em !important;
+  font-variant-numeric: tabular-nums !important;
+  white-space: nowrap !important;
+  text-align: center !important;
+  overflow: visible !important;
+}
+#pomodoroPanel .timer-ring-caption {
+  font-size: clamp(8px, .9vw, 10px) !important;
+  letter-spacing: .22em !important;
+}
+
+/* STOPWATCH — remains ring-free as requested; preserve a large, unclipped readout. */
+#stopwatchPanel .stopwatch-dial {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 120px !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  margin: 18px auto 20px !important;
+  padding: 18px 10px !important;
+  display: grid !important;
+  place-items: center !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+#stopwatchPanel .stopwatch-display {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-size: clamp(44px, 8vw, 78px) !important;
+  line-height: 1.16 !important;
+  letter-spacing: -.035em !important;
+  font-variant-numeric: tabular-nums !important;
+  white-space: nowrap !important;
+  text-align: center !important;
+  overflow: visible !important;
+}
+#stopwatchPanel .stopwatch-dial::before { display: none !important; content: none !important; }
+
+@media (max-width: 600px) {
+  #pomodoroPanel .pomodoro-dial {
+    width: min(86vw, 360px) !important;
+    margin: 14px auto 18px !important;
+  }
+  #pomodoroPanel .pomodoro-dial-content {
+    width: 80% !important;
+    gap: 9px !important;
+    padding: 10px 3px !important;
+  }
+  #pomodoroPanel .timer-time {
+    font-size: clamp(56px, 13vw, 78px) !important;
+  }
+  #pomodoroPanel .phase-chip { font-size: 9px !important; }
+  #pomodoroPanel .timer-ring-caption { font-size: 8px !important; letter-spacing: .16em !important; }
+  #stopwatchPanel .stopwatch-display {
+    font-size: clamp(40px, 10vw, 64px) !important;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  #pomodoroPanel .pomodoro-dial {
+    width: min(48vh, 290px) !important;
+    margin: 8px auto 10px !important;
+  }
+  #pomodoroPanel .pomodoro-dial-content { gap: 6px !important; }
+  #pomodoroPanel .timer-time { font-size: clamp(48px, 10vh, 68px) !important; }
+  #stopwatchPanel .stopwatch-dial { min-height: 86px !important; margin: 8px auto 10px !important; }
+  #stopwatchPanel .stopwatch-display { font-size: clamp(38px, 8vh, 58px) !important; }
+}
+</style>
+
+
+<style id="edufocus-safe-final-polish">
+
+/* EduFocus safe final polish — presentation only; no existing feature or storage logic changed. */
+:root {
+  --ef-accent: #7657e8;
+  --ef-accent-strong: #6545d6;
+  --ef-accent-soft: rgba(118, 87, 232, .14);
+  --ef-focus-ring: rgba(139, 115, 245, .42);
+}
+html[data-theme="dark"] .tabs {
+  border-color: rgba(151, 132, 240, .24);
+  background: linear-gradient(135deg, rgba(22, 25, 49, .96), rgba(13, 24, 45, .96));
+}
+html[data-theme="dark"] .tab.active {
+  color: #fff;
+  border-color: rgba(190, 174, 255, .55);
+  background: linear-gradient(120deg, #7657e8, #5b65d8 58%, #397fc2);
+  box-shadow: 0 5px 18px rgba(103, 79, 210, .28);
+}
+html[data-theme="light"] .tab.active {
+  color: #fff;
+  border-color: #7657e8;
+  background: linear-gradient(120deg, #7657e8, #5b65d8 58%, #397fc2);
+  box-shadow: 0 5px 16px rgba(103, 79, 210, .18);
+}
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--ef-focus-ring);
+  outline-offset: 2px;
+}
+:where(.card, .ef-card, .lab-card, .home-panel, .home-kpi-card, .dash-kpi, .chart-wrap) {
+  min-width: 0;
+}
+:where(.card, .ef-card, .lab-card) :where(input, select, textarea) {
+  width: 100%;
+  min-width: 0;
+}
+:where(.card, .ef-card, .lab-card) :where(button) {
+  max-width: 100%;
+}
+.tabs .tab { min-width: 0; }
+@media (max-width: 760px) {
+  .tabs {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs .tab { flex: 0 0 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tab-panel.active { animation: none !important; }
+}
+/* Keep the existing Pomodoro and Stopwatch dimensions and fullscreen rules intact. */
+
+</style>
+
+
+<style id="edufocus-complete-redesign-polish">
+/* EduFocus Complete Redesign — additive presentation layer only. */
+:root {
+  --ef-polish-purple: #7657e8;
+  --ef-polish-purple-strong: #6244d3;
+  --ef-polish-focus: rgba(118, 87, 232, .34);
+}
+html { scroll-padding-top: 22px; }
+body { overflow-x: clip; }
+
+/* Keep all existing sections visually consistent and resilient to long content. */
+:where(.card, .home-panel, .home-kpi-card, .lab-card, .ef-card, .ef-pane,
+       .chart-wrap, .dash-kpi, .stat, .task-item) { min-width: 0; }
+:where(.card, .lab-card, .ef-card) :where(input, select, textarea) {
+  max-width: 100%; min-width: 0;
+}
+:where(.card, .lab-card, .ef-card) :where(p, li, small, strong, label) {
+  overflow-wrap: anywhere;
+}
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--ef-polish-focus);
+  outline-offset: 2px;
+}
+
+/* More Tools remains a single home for the extra tools; its content can scroll
+   independently on smaller screens without hiding the close control or tabs. */
+#efAddonOverlay { padding: max(10px, env(safe-area-inset-top)) 12px max(10px, env(safe-area-inset-bottom)); }
+#efAddonPanel {
+  width: min(1100px, 100%);
+  max-width: 100%;
+  max-height: calc(100dvh - 24px);
+  min-height: 0;
+}
+#efAddonHead, #efAddonTabs { flex: 0 0 auto; min-width: 0; }
+#efAddonBody { min-height: 0; overflow: auto; overscroll-behavior: contain; }
+#efAddonTabs {
+  display: flex; flex-wrap: nowrap; gap: 7px; overflow-x: auto;
+  overscroll-behavior-x: contain; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+#efAddonTabs::-webkit-scrollbar { display: none; }
+#efAddonTabs button { flex: 0 0 auto; white-space: nowrap; }
+.ef-pane, .ef-grid, .ef-card { min-width: 0; }
+
+/* Settings remains a compact modal while long backup/help content stays reachable. */
+#settingsDialog {
+  max-width: min(760px, calc(100vw - 24px));
+  max-height: min(88dvh, 900px);
+  overscroll-behavior: contain;
+}
+
+/* Consistent interactive sizing, without changing the timer's visual scale. */
+@media (hover: hover) {
+  :where(.card, .home-panel, .lab-card, .ef-card) button:not(:disabled):hover {
+    filter: brightness(1.015);
+  }
+}
+@media (max-width: 900px) {
+  #efAddonOverlay { align-items: stretch; }
+  #efAddonPanel { width: 100%; height: auto; max-height: 100%; border-radius: 18px; }
+  #efAddonBody { padding-bottom: max(14px, env(safe-area-inset-bottom)); }
+  .tab-panel { scroll-margin-bottom: 100px; }
+}
+@media (max-width: 600px) {
+  #efAddonOverlay { padding: max(6px, env(safe-area-inset-top)) 6px max(6px, env(safe-area-inset-bottom)); }
+  #efAddonPanel { border-radius: 15px; }
+  #efAddonHead { gap: 8px; padding: 12px; }
+  #efAddonTabs { padding: 8px 10px; }
+  #efAddonTabs button { min-height: 40px; padding-inline: 12px; }
+  .ef-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .ef-card { min-width: 0; }
+  .ef-card :where(input, select, textarea) { width: 100%; }
+  .ef-card :where(.ef-row) { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+</style>
 </head>
 <body>
 <div id="efLoader" role="status" aria-live="polite" aria-label="Loading EduFocus"><div class="ef-l-box"><div class="ef-l-mark" aria-hidden="true">EF</div><div class="ef-l-word">Edu<b>Focus</b></div><div class="ef-l-tag">FOCUS · PLAN · ACHIEVE</div><div class="ef-l-bar" aria-hidden="true"><i></i></div></div></div>
@@ -3128,8 +3899,8 @@ setTimeout(window.efLoaderDone,5000);})();
 </div>
 <section class="stopwatch-panel" id="stopwatchPanel" aria-label="Stopwatch" hidden>
   <button aria-label="Open Stopwatch fullscreen" class="fs-trigger inline-fs" data-fullscreen="stopwatch" title="Fullscreen">⛶</button>
-  <div class="stopwatch-heading" id="stopwatchStatus">Ready when you are</div>
-  <div class="stopwatch-display" id="stopwatchDisplay" role="timer" aria-live="off">00:00:00</div>
+  <div class="stopwatch-heading" id="stopwatchStatus">STOPWATCH</div>
+  <div class="stopwatch-dial"><div class="stopwatch-display" id="stopwatchDisplay" role="timer" aria-live="off">00:00:00</div></div>
   <div class="stopwatch-actions">
     <button class="primary" id="stopwatchStart" type="button">▶ Start</button>
     <button class="secondary" id="stopwatchLap" type="button" disabled>＋ Lap</button>
@@ -3140,9 +3911,8 @@ setTimeout(window.efLoaderDone,5000);})();
 </section>
 <div class="timer-face" id="pomodoroPanel"><button aria-label="Open Pomodoro fullscreen" class="fs-trigger inline-fs" data-fullscreen="pomodoro" title="Fullscreen">⛶</button>
 <div class="timer-sub" id="timerStatus">Ready for a focus session?</div>
-<div class="phase-chip" id="phaseLabel">FOCUS SESSION · 1 / 4</div>
-<div class="timer-time" data-fs-time="" id="timerDisplay">25:00</div>
-<div class="focus-subject"><label class="hint" data-i18n="Subject for this session" for="focusSubject">Subject for this session</label><input autocomplete="off" class="input" id="focusSubject" list="subjectSuggestions" maxlength="60" placeholder="e.g. Mathematics"/></div><div class="presets">
+<div class="pomodoro-dial" id="pomodoroDial"><svg class="pomodoro-ring" viewBox="0 0 320 320" aria-hidden="true"><circle class="ring-track" cx="160" cy="160" r="145"/><circle class="ring-progress" id="pomodoroRingProgress" cx="160" cy="160" r="145"/></svg><div class="pomodoro-dial-content"><div class="phase-chip" id="phaseLabel">FOCUS SESSION · 1 / 4</div><div class="timer-time" data-fs-time="" id="timerDisplay">25:00</div><div class="timer-ring-caption" id="timerRingCaption">STAY FOCUSED</div></div></div>
+<div class="presets">
 <button class="secondary preset" data-min="25">25 min</button>
 <button class="secondary preset" data-min="50">50 min</button>
 <button class="secondary preset" data-min="90">90 min</button>
@@ -3441,7 +4211,7 @@ data.flashcards = Array.isArray(data.flashcards) ? data.flashcards : [];
 data.exams = Array.isArray(data.exams) ? data.exams : [];
 data.reminders = Array.isArray(data.reminders) ? data.reminders : [];
 if(!Number.isFinite(Number(data.dailyGoalMinutes)) || Number(data.dailyGoalMinutes)<15) data.dailyGoalMinutes=180;
-let focusDurationMs = 25*60*1000, breakDurationMs = 5*60*1000, durationMs = focusDurationMs, remainingMs = durationMs, endAt = null, running = false, finished = false, tickHandle = null;
+let focusDurationMs = 25*60*1000, breakDurationMs = 5*60*1000, longBreakDurationMs = 15*60*1000, durationMs = focusDurationMs, remainingMs = durationMs, endAt = null, running = false, finished = false, tickHandle = null;
 let pomodoroPhase = "focus", completedFocusSessions = 0, phaseTransitionHandle = null, phaseTransitioning = false;
 
 let efTimerAudioContext=null;
@@ -3535,7 +4305,11 @@ function timerRender(){
  const ms=Math.max(0,remainingMs), total=Math.ceil(ms/1000), m=Math.floor(total/60), s=total%60;
  $("phaseLabel").textContent=phaseTransitioning?(pomodoroPhase==="focus"?tx("FOCUS STARTING","පාඩම් කාලය ආරම්භ වෙමින්"):tx("BREAK STARTING","විවේක කාලය ආරම්භ වෙමින්")):pomodoroPhase==="focus"?`${tx("FOCUS SESSION","පාඩම් කාලය")} · ${completedFocusSessions%4+1} / 4`:`${tx("BREAK TIME","විවේක කාලය")} · ${Math.round(durationMs/60000)} MIN`;
  $("timerDisplay").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
- $("timerProgress").style.width=(durationMs?Math.min(100,Math.max(0,(1-ms/durationMs)*100)):0)+"%";
+ const progress=durationMs?Math.min(1,Math.max(0,1-ms/durationMs)):0;
+ $("timerProgress").style.width=(progress*100)+"%";
+ const ring=$("pomodoroRingProgress");if(ring){const circumference=2*Math.PI*145;ring.style.strokeDasharray=String(circumference);ring.style.strokeDashoffset=String(circumference*(1-progress));}
+ const caption=$("timerRingCaption");if(caption)caption.textContent=pomodoroPhase==="focus"?"STAY FOCUSED":"TAKE A BREATH";
+ document.querySelectorAll('[data-pomo-mode]').forEach(btn=>{const active=btn.dataset.pomoMode===pomodoroPhase;btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',String(active));});
  $("startPause").textContent=running?"Ⅱ Pause":"▶ Start";
  $("timerStatus").textContent=phaseTransitioning?tx("Get ready — next session starts in 2 seconds","සූදානම් වන්න — තත්පර 2කින් ඊළඟ සැසිය ආරම්භ වේ"):finished?(pomodoroPhase==="focus"?tx("Focus session complete! Break time.","Focus session එක අවසන්! විවේක කාලයයි."):tx("Break complete. Ready to focus?","විවේකය අවසන්. නැවත අවධානය යොමු කරමුද?")):running?(pomodoroPhase==="focus"?tx("FOCUS SESSION IN PROGRESS","පාඩම් සැසිය ක්‍රියාත්මකයි"):tx("BREAK TIME — RELAX","විවේක කාලය — විවේක ගන්න")):remainingMs<durationMs?tx("Session paused","සැසිය තාවකාලිකව නවතා ඇත"):pomodoroPhase==="focus"?tx("Ready for a focus session?","Focus session එකකට සූදානම්ද?"):tx("Ready when you are","ඔබ සූදානම් වූ විට පටන් ගන්න");
 }
@@ -3548,7 +4322,7 @@ function startTimer(playStartSound=true){
 }
 function pauseTimer(){if(phaseTransitioning){clearTimeout(phaseTransitionHandle);phaseTransitionHandle=null;phaseTransitioning=false;finished=false;timerRender();return;}if(!running)return;remainingMs=Math.max(0,endAt-Date.now());running=false;clearInterval(tickHandle);timerRender();}
 function resetTimer(){clearTimeout(phaseTransitionHandle);phaseTransitionHandle=null;phaseTransitioning=false;running=false;finished=false;clearInterval(tickHandle);remainingMs=durationMs;timerRender();}
-function setPomodoroPhase(phase){clearTimeout(phaseTransitionHandle);phaseTransitionHandle=null;phaseTransitioning=false;running=false;finished=false;clearInterval(tickHandle);pomodoroPhase=phase;durationMs=phase==="focus"?focusDurationMs:breakDurationMs;remainingMs=durationMs;timerRender();}
+function setPomodoroPhase(phase){clearTimeout(phaseTransitionHandle);phaseTransitionHandle=null;phaseTransitioning=false;running=false;finished=false;clearInterval(tickHandle);pomodoroPhase=phase;durationMs=phase==="focus"?focusDurationMs:(phase==="longBreak"?longBreakDurationMs:breakDurationMs);remainingMs=durationMs;timerRender();}
 function beginNextPomodoroPhase(phase){
  setPomodoroPhase(phase);phaseTransitioning=true;timerRender();
  phaseTransitionHandle=setTimeout(()=>{phaseTransitionHandle=null;phaseTransitioning=false;efPlayTimerSound("phaseStart");startTimer(false);timerRender();},2000);
@@ -3574,6 +4348,12 @@ function timerTick(){
  remainingMs=Math.max(0,endAt-Date.now());timerRender();
  if(remainingMs<=0){finishPomodoroPhase();}
 }
+document.querySelectorAll('[data-pomo-mode]').forEach(btn=>btn.addEventListener('click',()=>{
+ const mode=btn.dataset.pomoMode;
+ if(mode==='longBreak')longBreakDurationMs=15*60000;
+ else if(mode==='shortBreak')breakDurationMs=Math.max(1,Number($('breakMinutes').value)||5)*60000;
+ setPomodoroPhase(mode);
+}));
 document.querySelectorAll(".preset").forEach(btn=>btn.addEventListener("click",()=>{focusDurationMs=Number(btn.dataset.min)*60000;if(pomodoroPhase==="focus")durationMs=focusDurationMs;resetTimer();$("customMinutes").value=btn.dataset.min;}));
 $("setCustom").addEventListener("click",()=>{const n=Number($("customMinutes").value),b=Number($("breakMinutes").value);if(!Number.isInteger(n)||n<1||n>240||!Number.isInteger(b)||b<1||b>120){notify(tx("Study time must be 1–240 minutes and break time 1–120 minutes.","පාඩම් කාලය මිනිත්තු 1–240 අතරත් විවේක කාලය මිනිත්තු 1–120 අතරත් විය යුතුයි."));return;}focusDurationMs=n*60000;breakDurationMs=b*60000;durationMs=pomodoroPhase==="focus"?focusDurationMs:breakDurationMs;resetTimer();notify(tx("Study and break times updated.","පාඩම් සහ විවේක කාල සකස් කළා."));});
 $("startPause").addEventListener("click",()=>running?pauseTimer():startTimer());
@@ -3792,11 +4572,13 @@ function enterFocusFullscreen(kind,button){
  if(kind==='liveClock'){
   move(el.querySelector('#liveClockTitle'),'fs-label');move($('liveTime'),'fs-time');move($('liveDate'),'fs-sub');
  }else if(kind==='pomodoro'){
-  move($('phaseLabel'),'fs-phase-badge');move($('timerStatus'),'fs-sub');move($('timerDisplay'),'fs-time');
+  move($('timerStatus'),'fs-sub');move($('pomodoroDial'),'fs-pomodoro-dial');
+  // Keep fullscreen dedicated to the timer; setup controls remain on the normal page.
+  move(el.querySelector('.progress'));
   const controls=document.createElement('div');controls.className='fs-controls';content.appendChild(controls);
   ['startPause','resetTimer','skipPhase'].forEach(id=>{const node=$(id);if(node){fsOriginal.moves.push({node,parent:node.parentNode,next:node.nextSibling});controls.appendChild(node);}});
  }else if(kind==='stopwatch'){
-  move($('stopwatchStatus'),'stopwatch-heading');move($('stopwatchDisplay'),'fs-time');
+  move($('stopwatchStatus'),'stopwatch-heading');move(document.querySelector('#stopwatchPanel .stopwatch-dial'),'fs-stopwatch-dial');
   const controls=document.createElement('div');controls.className='fs-controls';content.appendChild(controls);
   ['stopwatchStart','stopwatchLap','stopwatchReset'].forEach(id=>{const node=$(id);if(node){fsOriginal.moves.push({node,parent:node.parentNode,next:node.nextSibling});controls.appendChild(node);}});
   move($('stopwatchLaps'),'stopwatch-laps');move(document.querySelector('#stopwatchPanel .stopwatch-note'),'stopwatch-note');
@@ -4278,7 +5060,7 @@ $('backupNudgeBtn').addEventListener('click',openS);
 try{var last=Number(localStorage.getItem(BK))||0,has=Object.keys(data.sessions||{}).length||(data.notes||[]).length||(data.flashcards||[]).length;
  if(has&&Date.now()-last>14*864e5)nb.classList.remove('is-hidden');}catch(e){}
 /* Subject-wise focus time */
-var fs=$('focusSubject');try{fs.value=localStorage.getItem('ef_focus_subject')||'';}catch(e){}
+var fs=$('focusSubject')||{value:'',addEventListener:function(){}};try{fs.value=localStorage.getItem('ef_focus_subject')||'';}catch(e){}
 fs.addEventListener('change',function(){try{localStorage.setItem('ef_focus_subject',fs.value.trim());}catch(e){}});
 window.efAddSubjectMinutes=function(key,mins){var s=(fs.value||'').trim()||'General';data.subjectTime=data.subjectTime||{};var d=data.subjectTime[key]=data.subjectTime[key]||{};d[s]=(d[s]||0)+mins;};
 window.efRenderSubjectTime=function(){var box=$('efSubjectTime');if(!box)return;box.textContent='';var tot={},st=data.subjectTime||{},now=new Date();
@@ -4503,69 +5285,41 @@ try{window.efLoaderDone()}catch(e){}
 <div id="buzzyRoot">
   <div id="buzzyHint" aria-hidden="true">Need a hand? I'm Buzzy!</div>
   <button id="buzzyLauncher" type="button" aria-label="Open Buzzy study guide" aria-expanded="false" aria-controls="buzzyPanel">
-    <svg viewBox="0 0 100 100" role="img" aria-label="Buzzy the bee">
-  <defs>
-    <linearGradient id="bzBodyGold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff08a"/><stop offset=".55" stop-color="#ffd34e"/><stop offset="1" stop-color="#f4a928"/>
-    </linearGradient>
-    <linearGradient id="bzWing" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity=".96"/><stop offset="1" stop-color="#8ed7ff" stop-opacity=".78"/>
-    </linearGradient>
-  </defs>
-  <ellipse cx="31" cy="25" rx="17" ry="12" fill="url(#bzWing)" stroke="#8bc9ec" stroke-width="2" transform="rotate(-27 31 25)"/>
-  <ellipse cx="69" cy="25" rx="17" ry="12" fill="url(#bzWing)" stroke="#8bc9ec" stroke-width="2" transform="rotate(27 69 25)"/>
-  <path d="M49 79 Q43 91 36 88" fill="none" stroke="#292b36" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M55 79 Q62 91 69 87" fill="none" stroke="#292b36" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M43 21 Q39 10 31 13 M57 21 Q61 10 69 13" fill="none" stroke="#292b36" stroke-width="2.8" stroke-linecap="round"/>
-  <circle cx="31" cy="13" r="2.5" fill="#292b36"/><circle cx="69" cy="13" r="2.5" fill="#292b36"/>
-  <ellipse cx="50" cy="53" rx="28" ry="31" fill="url(#bzBodyGold)" stroke="#292b36" stroke-width="2.6"/>
-  <path d="M24 42 Q50 33 76 42 L77 52 Q50 44 23 53Z" fill="#292b36"/>
-  <path d="M24 62 Q50 71 76 62 L72 72 Q50 83 28 72Z" fill="#292b36"/>
-  <path d="M30 31 Q50 23 70 31" fill="none" stroke="#fff7c6" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-  <ellipse cx="40" cy="49" rx="4.2" ry="5.7" fill="#242735"/>
-  <ellipse cx="60" cy="49" rx="4.2" ry="5.7" fill="#242735"/>
-  <circle cx="41.5" cy="47" r="1.5" fill="#fff"/>
-  <circle cx="61.5" cy="47" r="1.5" fill="#fff"/>
-  <ellipse cx="31" cy="59" rx="5" ry="3.2" fill="#f18b83" opacity=".58"/>
-  <ellipse cx="69" cy="59" rx="5" ry="3.2" fill="#f18b83" opacity=".58"/>
-  <path d="M43 61 Q50 68 57 61" fill="none" stroke="#292b36" stroke-width="2.7" stroke-linecap="round"/>
-  <path d="M19 57 L10 52 L13 64Z" fill="#292b36"/>
-  <path d="M81 57 L90 52 L87 64Z" fill="#292b36"/>
-  <path d="M45 83 Q50 87 55 83" fill="none" stroke="#292b36" stroke-width="2.4" stroke-linecap="round"/>
+    <svg viewBox="0 0 100 100" role="img" aria-label="Buzzy geometric bee icon" xmlns="http://www.w3.org/2000/svg">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M39 39C26 19 13 20 12 31c-1 10 12 17 29 19" fill="#70e1df" stroke="#d8ffff" stroke-width="3"/>
+    <path d="M61 39c13-20 26-19 27-8 1 10-12 17-29 19" fill="#70e1df" stroke="#d8ffff" stroke-width="3"/>
+    <path d="M50 28 69 39 69 62 50 75 31 62 31 39Z" fill="#f4f8ff" stroke="#a9c9ef" stroke-width="3"/>
+    <path d="M32 43 68 43 68 52 32 52Z" fill="#19345c"/>
+    <path d="M34 58 66 58 50 70Z" fill="#19345c"/>
+    <path d="M43 27 37 16M57 27 63 16" stroke="#b9d9ff" stroke-width="3"/>
+    <circle cx="36" cy="14" r="3" fill="#70e1df" stroke="none"/>
+    <circle cx="64" cy="14" r="3" fill="#70e1df" stroke="none"/>
+    <path d="M44 55h.5M56 55h.5" stroke="#19345c" stroke-width="4"/>
+    <path d="M45 63q5 4 10 0" fill="none" stroke="#19345c" stroke-width="2.5"/>
+    <path d="M31 47 19 43 22 55Z" fill="#70e1df" stroke="#d8ffff" stroke-width="2"/>
+    <path d="M69 47 81 43 78 55Z" fill="#70e1df" stroke="#d8ffff" stroke-width="2"/>
+  </g>
 </svg>
   </button>
   <section id="buzzyPanel" role="dialog" aria-label="Buzzy study guide" aria-modal="false">
     <header class="bz-head">
       <div class="bz-avatar" aria-hidden="true">
-        <svg viewBox="0 0 100 100">
-  <defs>
-    <linearGradient id="bzBodyGold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fff08a"/><stop offset=".55" stop-color="#ffd34e"/><stop offset="1" stop-color="#f4a928"/>
-    </linearGradient>
-    <linearGradient id="bzWing" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity=".96"/><stop offset="1" stop-color="#8ed7ff" stop-opacity=".78"/>
-    </linearGradient>
-  </defs>
-  <ellipse cx="31" cy="25" rx="17" ry="12" fill="url(#bzWing)" stroke="#8bc9ec" stroke-width="2" transform="rotate(-27 31 25)"/>
-  <ellipse cx="69" cy="25" rx="17" ry="12" fill="url(#bzWing)" stroke="#8bc9ec" stroke-width="2" transform="rotate(27 69 25)"/>
-  <path d="M49 79 Q43 91 36 88" fill="none" stroke="#292b36" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M55 79 Q62 91 69 87" fill="none" stroke="#292b36" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M43 21 Q39 10 31 13 M57 21 Q61 10 69 13" fill="none" stroke="#292b36" stroke-width="2.8" stroke-linecap="round"/>
-  <circle cx="31" cy="13" r="2.5" fill="#292b36"/><circle cx="69" cy="13" r="2.5" fill="#292b36"/>
-  <ellipse cx="50" cy="53" rx="28" ry="31" fill="url(#bzBodyGold)" stroke="#292b36" stroke-width="2.6"/>
-  <path d="M24 42 Q50 33 76 42 L77 52 Q50 44 23 53Z" fill="#292b36"/>
-  <path d="M24 62 Q50 71 76 62 L72 72 Q50 83 28 72Z" fill="#292b36"/>
-  <path d="M30 31 Q50 23 70 31" fill="none" stroke="#fff7c6" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-  <ellipse cx="40" cy="49" rx="4.2" ry="5.7" fill="#242735"/>
-  <ellipse cx="60" cy="49" rx="4.2" ry="5.7" fill="#242735"/>
-  <circle cx="41.5" cy="47" r="1.5" fill="#fff"/>
-  <circle cx="61.5" cy="47" r="1.5" fill="#fff"/>
-  <ellipse cx="31" cy="59" rx="5" ry="3.2" fill="#f18b83" opacity=".58"/>
-  <ellipse cx="69" cy="59" rx="5" ry="3.2" fill="#f18b83" opacity=".58"/>
-  <path d="M43 61 Q50 68 57 61" fill="none" stroke="#292b36" stroke-width="2.7" stroke-linecap="round"/>
-  <path d="M19 57 L10 52 L13 64Z" fill="#292b36"/>
-  <path d="M81 57 L90 52 L87 64Z" fill="#292b36"/>
-  <path d="M45 83 Q50 87 55 83" fill="none" stroke="#292b36" stroke-width="2.4" stroke-linecap="round"/>
+        <svg viewBox="0 0 100 100" role="img" aria-label="Buzzy geometric bee icon" xmlns="http://www.w3.org/2000/svg">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M39 39C26 19 13 20 12 31c-1 10 12 17 29 19" fill="#70e1df" stroke="#d8ffff" stroke-width="3"/>
+    <path d="M61 39c13-20 26-19 27-8 1 10-12 17-29 19" fill="#70e1df" stroke="#d8ffff" stroke-width="3"/>
+    <path d="M50 28 69 39 69 62 50 75 31 62 31 39Z" fill="#f4f8ff" stroke="#a9c9ef" stroke-width="3"/>
+    <path d="M32 43 68 43 68 52 32 52Z" fill="#19345c"/>
+    <path d="M34 58 66 58 50 70Z" fill="#19345c"/>
+    <path d="M43 27 37 16M57 27 63 16" stroke="#b9d9ff" stroke-width="3"/>
+    <circle cx="36" cy="14" r="3" fill="#70e1df" stroke="none"/>
+    <circle cx="64" cy="14" r="3" fill="#70e1df" stroke="none"/>
+    <path d="M44 55h.5M56 55h.5" stroke="#19345c" stroke-width="4"/>
+    <path d="M45 63q5 4 10 0" fill="none" stroke="#19345c" stroke-width="2.5"/>
+    <path d="M31 47 19 43 22 55Z" fill="#70e1df" stroke="#d8ffff" stroke-width="2"/>
+    <path d="M69 47 81 43 78 55Z" fill="#70e1df" stroke="#d8ffff" stroke-width="2"/>
+  </g>
 </svg>
       </div>
       <div class="bz-headcopy"><div class="bz-name">Buzzy</div><div class="bz-sub">Your EduFocus study companion</div></div>
@@ -4704,5 +5458,7 @@ try{window.efLoaderDone()}catch(e){}
   }catch(e){}
 })();
 </script>
+
+
 </body>
 </html>
