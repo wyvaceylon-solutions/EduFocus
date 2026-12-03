@@ -3853,10 +3853,10 @@ button:hover:not(:disabled){filter:brightness(1.07)}
 
 <style id="edufocus-mobile-landscape-pomodoro-square-ring">
 /* Additive, touch-device-only rule. Desktop/laptop and normal views are untouched. */
-@media screen and (orientation: landscape) and (max-height: 520px) and
-       (max-width: 1100px) and (pointer: coarse) {
+@media screen and (orientation: landscape) and (max-height: 820px) and
+       (max-width: 1800px) and (pointer: coarse) {
   .fullscreen-stage:has(.fs-content-pomodoro) {
-    padding: max(38px, env(safe-area-inset-top))
+    padding: max(14px, env(safe-area-inset-top))
              max(12px, env(safe-area-inset-right))
              max(8px, env(safe-area-inset-bottom))
              max(12px, env(safe-area-inset-left)) !important;
@@ -3979,11 +3979,11 @@ button:hover:not(:disabled){filter:brightness(1.07)}
 <style id="edufocus-mobile-landscape-final-timer-refinement">
 /* Only phone/tablet landscape Pomodoro fullscreen: remove the leftover circular orb,
    enlarge the square progress frame and make the countdown the visual focus. */
-@media screen and (orientation: landscape) and (max-height: 520px) and
-       (max-width: 1100px) and (pointer: coarse) {
+@media screen and (orientation: landscape) and (max-height: 820px) and
+       (max-width: 1800px) and (pointer: coarse) {
   .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial {
-    width: min(58vh, 430px, 84vw) !important;
-    height: min(58vh, 430px, 84vw) !important;
+    width: min(68vh, 500px, 88vw) !important;
+    height: min(68vh, 500px, 88vw) !important;
     flex: 0 1 auto !important;
     aspect-ratio: 1 / 1 !important;
     overflow: visible !important;
@@ -4000,7 +4000,7 @@ button:hover:not(:disabled){filter:brightness(1.07)}
     padding: 0 10px !important;
   }
   .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .timer-time {
-    font-size: clamp(88px, 23vh, 178px) !important;
+    font-size: clamp(100px, 28vh, 205px) !important;
     line-height: .96 !important;
     font-weight: 900 !important;
     letter-spacing: -.065em !important;
@@ -4022,6 +4022,38 @@ button:hover:not(:disabled){filter:brightness(1.07)}
 }
 </style>
 
+
+<style id="edufocus-mobile-landscape-wide-rectangle-timer">
+/* Final targeted refinement: a wide, shallow progress frame leaves more room for the
+   countdown digits while preserving the session labels and controls below it. */
+@media screen and (orientation: landscape) and (max-height: 820px) and
+       (max-width: 1800px) and (pointer: coarse) {
+  .fullscreen-stage:has(.fs-content-pomodoro) { gap: clamp(3px, .8vh, 8px) !important; }
+  .fullscreen-stage:has(.fs-content-pomodoro) .fs-content-pomodoro {
+    gap: clamp(3px, .8vh, 8px) !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial {
+    width: min(90vw, 1160px) !important;
+    height: min(46vh, 340px) !important;
+    min-height: 0 !important; max-width: 100% !important;
+    aspect-ratio: auto !important; flex: 0 1 auto !important; margin: 0 auto !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .pomodoro-dial-content {
+    width: 98% !important; height: 100% !important; padding: 0 16px !important;
+    gap: clamp(3px, .8vh, 9px) !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .timer-time {
+    width: 100% !important; font-size: clamp(100px, 24vh, 190px) !important;
+    line-height: .94 !important; letter-spacing: -.06em !important; white-space: nowrap !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .phase-chip {
+    font-size: clamp(10px, 1.8vh, 14px) !important; line-height: 1.1 !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .timer-ring-caption {
+    font-size: clamp(9px, 1.6vh, 12px) !important; line-height: 1.1 !important;
+  }
+}
+</style>
 </head>
 <body>
 <div id="efLoader" role="status" aria-live="polite" aria-label="Loading EduFocus"><div class="ef-l-box"><div class="ef-l-mark" aria-hidden="true">EF</div><div class="ef-l-word">Edu<b>Focus</b></div><div class="ef-l-tag">FOCUS · PLAN · ACHIEVE</div><div class="ef-l-bar" aria-hidden="true"><i></i></div></div></div>
@@ -5606,7 +5638,7 @@ try{window.efLoaderDone()}catch(e){}
   const svg = dial && dial.querySelector(".pomodoro-ring");
   const circle = document.getElementById("pomodoroRingProgress");
   const mobileLandscape = window.matchMedia(
-    "(orientation: landscape) and (max-height: 520px) and (max-width: 1100px) and (pointer: coarse)"
+    "(orientation: landscape) and (max-height: 820px) and (max-width: 1800px) and (pointer: coarse)"
   );
 
   let squareProgress = null;
