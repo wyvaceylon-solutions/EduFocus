@@ -3976,6 +3976,52 @@ button:hover:not(:disabled){filter:brightness(1.07)}
 }
 </style>
 
+<style id="edufocus-mobile-landscape-final-timer-refinement">
+/* Only phone/tablet landscape Pomodoro fullscreen: remove the leftover circular orb,
+   enlarge the square progress frame and make the countdown the visual focus. */
+@media screen and (orientation: landscape) and (max-height: 520px) and
+       (max-width: 1100px) and (pointer: coarse) {
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial {
+    width: min(58vh, 430px, 84vw) !important;
+    height: min(58vh, 430px, 84vw) !important;
+    flex: 0 1 auto !important;
+    aspect-ratio: 1 / 1 !important;
+    overflow: visible !important;
+  }
+  /* This pseudo-element was the circular shape visible inside the square frame. */
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial::before {
+    content: none !important;
+    display: none !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .pomodoro-dial-content {
+    width: 96% !important;
+    height: 100% !important;
+    gap: clamp(5px, 1.1vh, 10px) !important;
+    padding: 0 10px !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .timer-time {
+    font-size: clamp(88px, 23vh, 178px) !important;
+    line-height: .96 !important;
+    font-weight: 900 !important;
+    letter-spacing: -.065em !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .phase-chip {
+    font-size: clamp(10px, 1.7vh, 13px) !important;
+    letter-spacing: .12em !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro .fs-pomodoro-dial .timer-ring-caption {
+    font-size: clamp(9px, 1.5vh, 11px) !important;
+    letter-spacing: .28em !important;
+  }
+  .fullscreen-stage .fs-content-pomodoro > .fs-sub {
+    font-size: clamp(12px, 1.8vh, 15px) !important;
+    font-weight: 750 !important;
+    letter-spacing: .04em !important;
+    margin: 0 !important;
+  }
+}
+</style>
+
 </head>
 <body>
 <div id="efLoader" role="status" aria-live="polite" aria-label="Loading EduFocus"><div class="ef-l-box"><div class="ef-l-mark" aria-hidden="true">EF</div><div class="ef-l-word">Edu<b>Focus</b></div><div class="ef-l-tag">FOCUS · PLAN · ACHIEVE</div><div class="ef-l-bar" aria-hidden="true"><i></i></div></div></div>
